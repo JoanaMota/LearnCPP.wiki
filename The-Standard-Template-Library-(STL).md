@@ -165,11 +165,13 @@ Object John destroyed
 # Sorting Vectors `std::sort`, Deque `std::deque` and Friends `friend`
 
 `std::sort`
+`std::sort( element start, elment end)`
+`std::sort( element start, elment end, function pointer algorithm)`
 
-- Sort vector from one element to another.
+- Sort vector from one specified element to another.
 - If the vector contains objects it is necessary to create a sort algorithm which can be:
     - operator < overload on the objects class
-    - compare functions which can be passed to sort ad a function pointer
+    - compare functions which can be passed to sort as a function pointer
 - It is very costly in terms of computation (consider using `std::set` instead)
 
 `friend`
