@@ -166,9 +166,9 @@ Object John destroyed
 
 `std::sort`
 
-`std::sort( element start, elment end)`
+`std::sort (element start, elment end)`
 
-`std::sort( element start, elment end, function pointer algorithm)`
+`std::sort (element start, elment end, function pointer algorithm)`
 
 - Sort vector from one specified element to another.
 - If the vector contains objects it is necessary to create a sort algorithm which can be:
