@@ -165,7 +165,9 @@ Object John destroyed
 # Sorting Vectors `std::sort`, Deque `std::deque` and Friends `friend`
 
 `std::sort`
+
 `std::sort( element start, elment end)`
+
 `std::sort( element start, elment end, function pointer algorithm)`
 
 - Sort vector from one specified element to another.
