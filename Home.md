@@ -16,7 +16,7 @@ My implementation of the exercises from the Udemy Course - Learn Advanced C++ Pr
 
 - Operating Overloading
     - Overloading the assignment operator `=`
-    - Overloading left bit shift 
+    - Overloading left bit shift `<<`
     - A complex number class
     - Overloading plus `+`
     - Overloading equality test
