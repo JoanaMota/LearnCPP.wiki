@@ -9,6 +9,7 @@ const CTest &operator=(const CTest &f_other)
     return *this;
 }
 ```
+Note: method cannot be const because it have to update member values.
 
 `f_other` : Reference to the other object, it must be const to prevent the method from changing the input arg.
 
