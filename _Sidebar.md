@@ -6,6 +6,7 @@
   - [Left Bit Shift Operator Overloading][OOBitShift]
   - [Complex Numbers Class][ComplexNumbers]
   - [Plus Operator Overloading][OOPlus]
+  - [Equality Test Overloading][OOEquality]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 [STL]: https://github.com/JoanaMota/LearnCPP/wiki/The-Standard-Template-Library-(STL)
@@ -13,3 +14,4 @@
 [OOBitShift]: https://github.com/JoanaMota/LearnCPP/wiki/Left-Bit-Shift-Overloading
 [ComplexNumbers]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Number-Class
 [OOPlus]: https://github.com/JoanaMota/LearnCPP/wiki/Plus-Operator-Overloading
+[OOEquality]: https://github.com/JoanaMota/LearnCPP/wiki/Equality-Test-Overloading
