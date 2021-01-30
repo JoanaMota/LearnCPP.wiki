@@ -6,3 +6,17 @@
 Class to generate complex numbers.
 
 > In `complex.hpp` I implemented the functions declarations also in the header file only because I am lazy and didn't want to compile another source file, but function declarations outside the class definition should be on a separate source file:exclamation:
+
+
+**Exercise Expected Output**
+```
+Default Constructor
+Parameterized Constructor
+Copy Constructor
+Copy Constructor
+Assignment Operator
+Parameterized Constructor
+(2,3)
+(5,10)
+(2,3) and (5,10)
+```
