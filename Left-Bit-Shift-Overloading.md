@@ -17,15 +17,6 @@ friend std::ostream &operator<<(std::ostream &f_out, const CTest &f_test)
 }
 ```
 
-`+` operator has right left associative, for example in:
-```cpp
-int value = 1 + 2 + 5;
-// equal
-int value = 1 + (2 + 5);
-```
-We first do `2 + 5` and then `1 + 7`.
-
-
 **Exercise Expected Output**
 ```
 10 : Mike
