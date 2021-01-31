@@ -1,6 +1,6 @@
 # Overloading the Plus Operator `+`
 
-The plus operator assignment overload was implemented on the `complex` class from the previous exercise to sum complex numbers. 
+The plus operator overload was implemented on the `complex` class from the previous exercise to sum complex numbers. 
 
 [Checkout the code for the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/complex.hpp)
 

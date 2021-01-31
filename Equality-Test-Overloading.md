@@ -1,5 +1,5 @@
 # Overloading The Equality Test
-The equality operator assignment overload was implemented on the `complex` class from the other exercises to compare complex numbers. 
+The equality operator overload was implemented on the `complex` class from the other exercises to compare complex numbers. 
 
 [Checkout the code for the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/complex.hpp)
 
