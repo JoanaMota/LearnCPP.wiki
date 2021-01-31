@@ -1,0 +1,22 @@
+# Vectors and Memory `std::vector`
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/4_STL/2_Vectors_and_Memory.cpp)
+
+[Vector in C++ STL](https://www.geeksforgeeks.org/vector-in-cpp-stl/)
+
+`size()` - Number of elements. **Resize** updates the vector size up or down
+
+`capacity()` - Number of elements for which there is allocated memory. **Reserve** updates the vector capacity only up
+
+**`vector` in Memory:**
+
+The `vector` instance you have on the stack is a small object containing a pointer to a heap-allocated buffer, plus some extra variables to keep track of the size and and capacity of the vector. The heap-allocated buffer has a fixed capacity. When you reach the **end of the buffer, a new buffer will be allocated somewhere else on the heap** and all the previous elements will be moved into the new one. Their addresses will therefore change.
+
+The storage is growing geometrically to ensure the requirement of the amortized O(1) `push_back()`. The growth factor is 2 (Capn+1 = Capn + Capn) in most implementations of the C++ Standard Library (GCC, Clang, STLPort) and 1.5 (Capn+1 = Capn + Capn / 2) in the MSVC variant.
+
+# 2D Vectors `std::vector<std::vector<type>>`
+
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/4_STL/3_2D_Vectors.cpp)
+
+[2D Vector In C++ With User Defined Size](https://www.geeksforgeeks.org/2d-vector-in-cpp-with-user-defined-size/)
+
+Like Matrixes.

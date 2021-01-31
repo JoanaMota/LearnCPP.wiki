@@ -1,6 +1,18 @@
 # Menu
 [Home][home]
-- [The Standard Template Library (STL)][STL]
+- The Standard Template Library (STL)
+    - [Vectors][Vectors]
+      - Vectors and Memory
+      - 2D Vectors
+    - [Lists][Lists]
+    - [Maps][Maps]
+        - Custom objects as Map values
+        - Custom objects as Map keys
+        - Multimap
+    - [Sets][Sets]
+    - [Stacks and queues][StacksQueues]
+    - [Sorting Vectors, Deque and Friend][SortingVector]
+    - [STL complex data types][ComplexData]
 - Operator Overloading
   - [Assignment Operator Overloading][OOAssignment]
   - [Left Bit Shift Operator Overloading][OOBitShift]
@@ -10,7 +22,15 @@
   - [Dereference Operator Overloading][OODereference]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
-[STL]: https://github.com/JoanaMota/LearnCPP/wiki/The-Standard-Template-Library-(STL)
+
+[Vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
+[Lists]: https://github.com/JoanaMota/LearnCPP/wiki/Lists
+[Maps]: https://github.com/JoanaMota/LearnCPP/wiki/Maps
+[Sets]: https://github.com/JoanaMota/LearnCPP/wiki/Sets
+[StacksQueues]: https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues
+[SortingVector]: https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend
+[ComplexData]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types
+
 [OOAssignment]: https://github.com/JoanaMota/LearnCPP/wiki/Assignment-Operator-Overloading
 [OOBitShift]: https://github.com/JoanaMota/LearnCPP/wiki/Left-Bit-Shift-Overloading
 [ComplexNumbers]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Number-Class
