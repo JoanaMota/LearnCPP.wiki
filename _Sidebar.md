@@ -22,6 +22,9 @@
   - [Dereference Operator Overloading][OODereference]
 - Templates
   - [Templates Intro][Templates]
+  - [Template Functions][TF]
+  - [Template Classes][TC]
+  - [Template Functions and Type Inference][TFTI]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 
@@ -41,3 +44,6 @@
 [OODereference]: https://github.com/JoanaMota/LearnCPP/wiki/Dereference-Operator-Overloading
 
 [Templates]: https://github.com/JoanaMota/LearnCPP/wiki/Templates
+[TF]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions
+[TC]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Classes
+[TFTI]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions-and-Type-Inference
