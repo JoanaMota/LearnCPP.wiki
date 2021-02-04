@@ -20,6 +20,8 @@
   - [Plus Operator Overloading][OOPlus]
   - [Equality Test Overloading][OOEquality]
   - [Dereference Operator Overloading][OODereference]
+- Templates
+  - [Templates Intro][Templates]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 
@@ -37,3 +39,5 @@
 [OOPlus]: https://github.com/JoanaMota/LearnCPP/wiki/Plus-Operator-Overloading
 [OOEquality]: https://github.com/JoanaMota/LearnCPP/wiki/Equality-Test-Overloading
 [OODereference]: https://github.com/JoanaMota/LearnCPP/wiki/Dereference-Operator-Overloading
+
+[Templates]: https://github.com/JoanaMota/LearnCPP/wiki/Templates
