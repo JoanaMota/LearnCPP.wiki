@@ -1,5 +1,5 @@
 # Vectors and Memory `std::vector`
-[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/4_STL/2_Vectors_and_Memory.cpp)
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/2_Vectors_and_Memory.cpp)
 
 [Vector in C++ STL](https://www.geeksforgeeks.org/vector-in-cpp-stl/)
 
@@ -15,7 +15,7 @@ The storage is growing geometrically to ensure the requirement of the amortized 
 
 # 2D Vectors `std::vector<std::vector<type>>`
 
-[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/4_STL/3_2D_Vectors.cpp)
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/3_2D_Vectors.cpp)
 
 [2D Vector In C++ With User Defined Size](https://www.geeksforgeeks.org/2d-vector-in-cpp-with-user-defined-size/)
 

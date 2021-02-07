@@ -1,6 +1,6 @@
 # Sorting Vectors `std::sort`, Deque `std::deque` and Friends `friend`
 
-[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/4_STL/11_sorting_vectors_deque_friend.cpp)
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/11_sorting_vectors_deque_friend.cpp)
 
 `std::sort`
 

@@ -1,5 +1,5 @@
 # Overloading the Left Bit Shift Operator `<<`
-[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/2_overloading_left_bit_shift.cpp)
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/OperatorOverloading/2_overloading_left_bit_shift.cpp)
 
 We want to be able to do this:
 ```cpp

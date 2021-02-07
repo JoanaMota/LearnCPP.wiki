@@ -2,9 +2,9 @@
 
 The plus operator overload was implemented on the `complex` class from the previous exercise to sum complex numbers. 
 
-[Checkout the code for the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/complex.hpp)
+[Checkout the code for the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/OperatorOverloading/complex.hpp)
 
-[Checkout the code that uses the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/4_overloading_plus_operator.cpp)
+[Checkout the code that uses the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/OperatorOverloading/4_overloading_plus_operator.cpp)
 
 This can be declared as a **friend**, **free standing** and **member** function.
 > The author prefers to implement them as free standing functions.

@@ -1,6 +1,6 @@
 ## Sets `std::sets`
 
-[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/4_STL/9_sets.cpp)
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/9_sets.cpp)
 
 [Set in C++ Standard Template Library (STL)](https://www.geeksforgeeks.org/set-in-cpp-stl/)
 

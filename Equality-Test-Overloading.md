@@ -1,9 +1,9 @@
 # Overloading The Equality Test
 The equality operator overload was implemented on the `complex` class from the other exercises to compare complex numbers. 
 
-[Checkout the code for the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/complex.hpp)
+[Checkout the code for the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/OperatorOverloading/complex.hpp)
 
-[Checkout the code that uses the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/5_overloading_equality_test.cpp)
+[Checkout the code that uses the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/OperatorOverloading/5_overloading_equality_test.cpp)
 
 ```cpp
 bool operator==(const CComplex &other) const

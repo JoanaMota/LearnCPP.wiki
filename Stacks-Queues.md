@@ -1,6 +1,6 @@
 # Stacks `std::stack` and Queues `std::queue`
 
-[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/4_STL/10_stacks_and_queus.cpp)
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/10_stacks_and_queus.cpp)
 
 **Stack - LIFO** (Last In First Out)
 

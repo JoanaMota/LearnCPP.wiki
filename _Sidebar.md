@@ -25,6 +25,7 @@
   - [Template Functions][TF]
   - [Template Classes][TC]
   - [Template Functions and Type Inference][TFTI]
+  - [Template Arguments][TA]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 
@@ -47,3 +48,4 @@
 [TF]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions
 [TC]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Classes
 [TFTI]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions-and-Type-Inference
+[TFTI]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments

@@ -1,5 +1,5 @@
 # Overloading the Assignment Operator `=`
-[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/1_overloading_assignment_operator.cpp)
+[Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/OperatorOverloading/1_overloading_assignment_operator.cpp)
 
 ``` cpp
 const CTest &operator=(const CTest &f_other)

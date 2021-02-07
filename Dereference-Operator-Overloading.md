@@ -1,9 +1,9 @@
 # Overloading the Dereference Operator `*`
 The dereference operator overload was implemented on the `complex` class from the other exercises to get the complex conjugate of a complex number. 
 
-[Checkout the code for the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/complex.hpp)
+[Checkout the code for the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/OperatorOverloading/complex.hpp)
 
-[Checkout the code that uses the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/5_OperatorOverloading/6_overloading_dereference_operator.cpp)
+[Checkout the code that uses the Complex Numbers class](https://github.com/JoanaMota/LearnCPP/blob/main/OperatorOverloading/6_overloading_dereference_operator.cpp)
 
 ```cpp
 CComplex operator*() const
