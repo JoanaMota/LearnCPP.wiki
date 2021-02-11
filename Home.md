@@ -1,5 +1,5 @@
 # Learn Advanced C++
-My implementation of the exercises from the Udemy Course - Learn Advanced C++ Programming
+My implementation of the exercises from the Udemy Course - Learn Advanced C++ Programming and also some of my personal notes and thoughts.
 
 - The Standard Template Library (STL)
     - [Vectors](https://github.com/JoanaMota/LearnCPP/wiki/Vectors)
