@@ -26,6 +26,8 @@
   - [Template Classes][TC]
   - [Template Functions and Type Inference][TFTI]
   - [Template Arguments][TA]
+  - [Template Specialization][TS]
+  - [Template Partial and Explicit Specialization][TPES]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 
@@ -50,3 +52,5 @@
 [TFTI]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions-and-Type-Inference
 [TFTI]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
 [TA]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
+[TS]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Specialization
+[TPES]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Partial-And-Explicit-Specialization
