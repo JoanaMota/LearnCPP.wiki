@@ -6,7 +6,7 @@ A functor (or function object) is a C++ class that acts like a function. Functor
 
 It's an alternative to function pointer
 
-Calling a functor looks like a functional call but it's not it's only the round brackets operator being applied through functor object to the input value. Like this:
+Calling a functor looks like a functional call but it's not, it's only the round brackets operator being applied through functor object to the input value. Like this:
 ```cpp
 MyFunctor(10);
 // Same as
