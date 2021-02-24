@@ -28,6 +28,10 @@
   - [Template Arguments][TA]
   - [Template Specialization][TS]
   - [Template Partial and Explicit Specialization][TPES]
+- Passing Functions to Functions
+    - [Function Pointers][FP]
+    - [Abstract Classes and Pure Virtual Functions][ACPVF]
+    - [Functors][F]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 
@@ -54,3 +58,7 @@
 [TA]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
 [TS]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Specialization
 [TPES]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Partial-And-Explicit-Specialization
+
+[FP]: https://github.com/JoanaMota/LearnCPP/wiki/Function-Pointers
+[ACPVF]: https://github.com/JoanaMota/LearnCPP/wiki/Abstract-Classes-Pure-Virtual-Functions
+[F]: https://github.com/JoanaMota/LearnCPP/wiki/Functors
