@@ -28,6 +28,10 @@
   - [Template Arguments][TA]
   - [Template Specialization][TS]
   - [Template Partial and Explicit Specialization][TPES]
+- Virtual Functions
+    - [Virtual Functions Intro][VF]
+    - [Virtual Destructor, Constructors and Copy Constructors][VDCCC]
+    - [Run Time Type Information RTTI][RTTI]
 - Passing Functions to Functions
     - [Function Pointers][FP]
     - [Abstract Classes and Pure Virtual Functions][ACPVF]
@@ -58,6 +62,10 @@
 [TA]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
 [TS]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Specialization
 [TPES]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Partial-And-Explicit-Specialization
+
+[VF]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Functions
+[VDCCC]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Destructore-Constructores-Copy-Constructors
+[RTTI]: https://github.com/JoanaMota/LearnCPP/wiki/Run-Time-Type-Information-RTTI
 
 [FP]: https://github.com/JoanaMota/LearnCPP/wiki/Function-Pointers
 [ACPVF]: https://github.com/JoanaMota/LearnCPP/wiki/Abstract-Classes-Pure-Virtual-Functions
