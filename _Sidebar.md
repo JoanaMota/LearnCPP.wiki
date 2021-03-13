@@ -36,6 +36,10 @@
     - [Function Pointers][FP]
     - [Abstract Classes and Pure Virtual Functions][ACPVF]
     - [Functors][F]
+- [Linked List][LL]
+    - Singly Linked List
+        - [SLL Insertion and Deletion][SLLID]
+        - [SLL Length, Search, Count and Remove Duplicates][SLLLSCRD]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 
@@ -70,3 +74,7 @@
 [FP]: https://github.com/JoanaMota/LearnCPP/wiki/Function-Pointers
 [ACPVF]: https://github.com/JoanaMota/LearnCPP/wiki/Abstract-Classes-Pure-Virtual-Functions
 [F]: https://github.com/JoanaMota/LearnCPP/wiki/Functors
+
+[LL]: https://github.com/JoanaMota/LearnCPP/wiki/Linked-List-Intro
+[SLLID]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-Linked-List-Insertion-Deletion
+[SLLLSCRD]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-LL-Length-Search-Count
