@@ -13,7 +13,7 @@ struct Node
 tail->next = temp;
 tail = temp;
 ``` 
-<img src="images/singlyLinkedList_insertion_end.png" width="40%">
+<img src="images/singlyLinkedList_insertion_end.png" width="70%">
 
 ### Insert at the start:
 ``` cpp
@@ -31,7 +31,7 @@ for (int i = 0; i < position; i++)
     current = current->next;
 }
 ``` 
-<img src="images/singlyLinkedList_insertion_iterate.png" width="60%">
+<img src="images/singlyLinkedList_insertion_iterate.png" width="80%">
 
 2. Then add the new node at that position
 ``` cpp
@@ -39,7 +39,7 @@ temp->data = value;
 previous->next = temp;
 temp->next = current;
 ``` 
-<img src="images/singlyLinkedList_insertion_midle.png" width="60%">
+<img src="images/singlyLinkedList_insertion_midle.png" width="80%">
 
 ## Deletion
 [Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/LinkedList/7_deletion_singly_linked_list.cpp)

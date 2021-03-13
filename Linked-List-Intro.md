@@ -36,4 +36,5 @@ struct Node
 ![](images/doublyLinkedList.png)
 ## Circular Linked List
 ![](images/circularLinkedList.png)
+
 Can be also Singly or Circular
