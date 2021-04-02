@@ -40,6 +40,11 @@
     - Singly Linked List
         - [SLL Insertion and Deletion][SLLID]
         - [SLL Length, Search, Count and Remove Duplicates][SLLLSCRD]
+    - Doubly Linked List
+        - [DLL Insertion and Deletion][DLLID]
+        - [DLL Length, Reverse and Remove Duplicates][DLLLRRD]
+    - Circular Linked List
+        - [CLL Insertion and Deletion][CLLID]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 
@@ -78,3 +83,6 @@
 [LL]: https://github.com/JoanaMota/LearnCPP/wiki/Linked-List-Intro
 [SLLID]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-Linked-List-Insertion-Deletion
 [SLLLSCRD]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-LL-Length-Search-Count
+[DLLID]: https://github.com/JoanaMota/LearnCPP/wiki/Doubly-Linked-List-Insertion-Deletion
+[DLLLRRD]: https://github.com/JoanaMota/LearnCPP/wiki/DLL-Remove-Duplicates-Length-Reverse
+[CLLID]: https://github.com/JoanaMota/LearnCPP/wiki/Circular-Linked-List-Insertion-Deletion

@@ -32,9 +32,50 @@ struct Node
 };
 ```
 ![](images/singlyLinkedList.png)
+
 ## Doubly Linked List
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/LinkedList/11_structure_doubly_linked_list.cpp)
+
+```cpp
+struct Node
+{
+    Node * previous;
+    int data;
+    Node * next;
+};
+```
 ![](images/doublyLinkedList.png)
+
+**Advantages over SLL:**
+- We can move in the 2 directions.
+- The deletion operation is more efficient if given a pointer to the node to be deleted.
+- Easier to insert a node.
+**Disadvantages over SLL:**
+- Every node requires a more space for the previous pointer.
+- All operations require extra effort because we need to also maintain the previous pointer. We will need always to keep correct connections in both ends of the node.
+
 ## Circular Linked List
+Can be also Singly or Circular.
+```cpp
+struct Node
+{
+    int data;
+    Node * next;
+};
+// OR
+struct Node
+{
+    Node * previous;
+    int data;
+    Node * next;
+};
+```
 ![](images/circularLinkedList.png)
 
-Can be also Singly or Circular
+
+Only one pointer is required.
+
+### Applications:
+- processes on a computer
+- multiplayer games in which all players are kept in a CLL and the pointer keeps moving forward as a player changes ( I did not understand this example but ok :confused:)
+
