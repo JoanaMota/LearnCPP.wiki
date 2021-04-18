@@ -68,4 +68,4 @@ My implementation of the exercises from the Udemy Course - Learn Advanced C++ Pr
   - [Iterable Classes](https://github.com/JoanaMota/LearnCPP/wiki/Iterable-Classes)
   - [Initialization C++98 vs C++11](https://github.com/JoanaMota/LearnCPP/wiki/Initialization#initialization)
   - [Initializer Lists](https://github.com/JoanaMota/LearnCPP/wiki/Initialization#initializer-lists)
-  - [Object Initialization, Default and Delete](https://github.com/JoanaMota/LearnCPP/wiki/Initialization)
+  - [Object Initialization, Default and Delete](https://github.com/JoanaMota/LearnCPP/wiki/Initialization#object-initialization-default-and-delete)

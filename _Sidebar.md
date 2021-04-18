@@ -1,88 +1,103 @@
 # Menu
+
 [Home][home]
+
 - The Standard Template Library (STL)
-    - [Vectors][Vectors]
-      - Vectors and Memory
-      - 2D Vectors
-    - [Lists][Lists]
-    - [Maps][Maps]
-        - Custom objects as Map values
-        - Custom objects as Map keys
-        - Multimap
-    - [Sets][Sets]
-    - [Stacks and queues][StacksQueues]
-    - [Sorting Vectors, Deque and Friend][SortingVector]
-    - [STL complex data types][ComplexData]
+  - [Vectors][vectors]
+    - Vectors and Memory
+    - 2D Vectors
+  - [Lists][lists]
+  - [Maps][maps]
+    - Custom objects as Map values
+    - Custom objects as Map keys
+    - Multimap
+  - [Sets][sets]
+  - [Stacks and queues][stacksqueues]
+  - [Sorting Vectors, Deque and Friend][sortingvector]
+  - [STL complex data types][complexdata]
 - Operator Overloading
-  - [Assignment Operator Overloading][OOAssignment]
-  - [Left Bit Shift Operator Overloading][OOBitShift]
-  - [Complex Numbers Class][ComplexNumbers]
-  - [Plus Operator Overloading][OOPlus]
-  - [Equality Test Overloading][OOEquality]
-  - [Dereference Operator Overloading][OODereference]
+  - [Assignment Operator Overloading][ooassignment]
+  - [Left Bit Shift Operator Overloading][oobitshift]
+  - [Complex Numbers Class][complexnumbers]
+  - [Plus Operator Overloading][ooplus]
+  - [Equality Test Overloading][ooequality]
+  - [Dereference Operator Overloading][oodereference]
 - Templates
-  - [Templates Intro][Templates]
-  - [Template Functions][TF]
-  - [Template Classes][TC]
-  - [Template Functions and Type Inference][TFTI]
-  - [Template Arguments][TA]
-  - [Template Specialization][TS]
-  - [Template Partial and Explicit Specialization][TPES]
+  - [Templates Intro][templates]
+  - [Template Functions][tf]
+  - [Template Classes][tc]
+  - [Template Functions and Type Inference][tfti]
+  - [Template Arguments][ta]
+  - [Template Specialization][ts]
+  - [Template Partial and Explicit Specialization][tpes]
 - Virtual Functions
-    - [Virtual Functions Intro][VF]
-    - [Virtual Destructor, Constructors and Copy Constructors][VDCCC]
-    - [Run Time Type Information RTTI][RTTI]
+  - [Virtual Functions Intro][vf]
+  - [Virtual Destructor, Constructors and Copy Constructors][vdccc]
+  - [Run Time Type Information RTTI][rtti]
 - Passing Functions to Functions
-    - [Function Pointers][FP]
-    - [Abstract Classes and Pure Virtual Functions][ACPVF]
-    - [Functors][F]
-- [Linked List][LL]
-    - Singly Linked List
-        - [SLL Insertion and Deletion][SLLID]
-        - [SLL Length, Search, Count and Remove Duplicates][SLLLSCRD]
-    - Doubly Linked List
-        - [DLL Insertion and Deletion][DLLID]
-        - [DLL Length, Reverse and Remove Duplicates][DLLLRRD]
-    - Circular Linked List
-        - [CLL Insertion and Deletion][CLLID]
+  - [Function Pointers][fp]
+  - [Abstract Classes and Pure Virtual Functions][acpvf]
+  - [Functors][f]
+- [Linked List][ll]
+  - Singly Linked List
+    - [SLL Insertion and Deletion][sllid]
+    - [SLL Length, Search, Count and Remove Duplicates][slllscrd]
+  - Doubly Linked List
+    - [DLL Insertion and Deletion][dllid]
+    - [DLL Length, Reverse and Remove Duplicates][dlllrrd]
+  - Circular Linked List
+    - [CLL Insertion and Deletion][cllid]
+- Other Topics
+  - [Multiple Inheritance][mi]
+  - [`auto` Keyword][auto]
+  - [Enhanced `for` Loop][efl]
+  - [Nested Template Classes][ntc]
+  - [Ring/Circular Buffer][rb]
+  - [Iterable Classes][iterableclasses]
+  - [Initialization C++98 vs C++11][initialization]
+  - [Initializer Lists][initializerlists]
+  - [Object Initialization, Default and Delete][objectinitialization]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
-
-[Vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
-[Lists]: https://github.com/JoanaMota/LearnCPP/wiki/Lists
-[Maps]: https://github.com/JoanaMota/LearnCPP/wiki/Maps
-[Sets]: https://github.com/JoanaMota/LearnCPP/wiki/Sets
-[StacksQueues]: https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues
-[SortingVector]: https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend
-[ComplexData]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types
-
-[OOAssignment]: https://github.com/JoanaMota/LearnCPP/wiki/Assignment-Operator-Overloading
-[OOBitShift]: https://github.com/JoanaMota/LearnCPP/wiki/Left-Bit-Shift-Overloading
-[ComplexNumbers]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Number-Class
-[OOPlus]: https://github.com/JoanaMota/LearnCPP/wiki/Plus-Operator-Overloading
-[OOEquality]: https://github.com/JoanaMota/LearnCPP/wiki/Equality-Test-Overloading
-[OODereference]: https://github.com/JoanaMota/LearnCPP/wiki/Dereference-Operator-Overloading
-
-[Templates]: https://github.com/JoanaMota/LearnCPP/wiki/Templates
-[TF]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions
-[TC]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Classes
-[TFTI]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions-and-Type-Inference
-[TFTI]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
-[TA]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
-[TS]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Specialization
-[TPES]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Partial-And-Explicit-Specialization
-
-[VF]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Functions
-[VDCCC]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Destructore-Constructores-Copy-Constructors
-[RTTI]: https://github.com/JoanaMota/LearnCPP/wiki/Run-Time-Type-Information-RTTI
-
-[FP]: https://github.com/JoanaMota/LearnCPP/wiki/Function-Pointers
-[ACPVF]: https://github.com/JoanaMota/LearnCPP/wiki/Abstract-Classes-Pure-Virtual-Functions
-[F]: https://github.com/JoanaMota/LearnCPP/wiki/Functors
-
-[LL]: https://github.com/JoanaMota/LearnCPP/wiki/Linked-List-Intro
-[SLLID]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-Linked-List-Insertion-Deletion
-[SLLLSCRD]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-LL-Length-Search-Count
-[DLLID]: https://github.com/JoanaMota/LearnCPP/wiki/Doubly-Linked-List-Insertion-Deletion
-[DLLLRRD]: https://github.com/JoanaMota/LearnCPP/wiki/DLL-Remove-Duplicates-Length-Reverse
-[CLLID]: https://github.com/JoanaMota/LearnCPP/wiki/Circular-Linked-List-Insertion-Deletion
+[vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
+[lists]: https://github.com/JoanaMota/LearnCPP/wiki/Lists
+[maps]: https://github.com/JoanaMota/LearnCPP/wiki/Maps
+[sets]: https://github.com/JoanaMota/LearnCPP/wiki/Sets
+[stacksqueues]: https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues
+[sortingvector]: https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend
+[complexdata]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types
+[ooassignment]: https://github.com/JoanaMota/LearnCPP/wiki/Assignment-Operator-Overloading
+[oobitshift]: https://github.com/JoanaMota/LearnCPP/wiki/Left-Bit-Shift-Overloading
+[complexnumbers]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Number-Class
+[ooplus]: https://github.com/JoanaMota/LearnCPP/wiki/Plus-Operator-Overloading
+[ooequality]: https://github.com/JoanaMota/LearnCPP/wiki/Equality-Test-Overloading
+[oodereference]: https://github.com/JoanaMota/LearnCPP/wiki/Dereference-Operator-Overloading
+[templates]: https://github.com/JoanaMota/LearnCPP/wiki/Templates
+[tf]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions
+[tc]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Classes
+[tfti]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions-and-Type-Inference
+[tfti]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
+[ta]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
+[ts]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Specialization
+[tpes]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Partial-And-Explicit-Specialization
+[vf]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Functions
+[vdccc]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Destructore-Constructores-Copy-Constructors
+[rtti]: https://github.com/JoanaMota/LearnCPP/wiki/Run-Time-Type-Information-RTTI
+[fp]: https://github.com/JoanaMota/LearnCPP/wiki/Function-Pointers
+[acpvf]: https://github.com/JoanaMota/LearnCPP/wiki/Abstract-Classes-Pure-Virtual-Functions
+[f]: https://github.com/JoanaMota/LearnCPP/wiki/Functors
+[ll]: https://github.com/JoanaMota/LearnCPP/wiki/Linked-List-Intro
+[sllid]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-Linked-List-Insertion-Deletion
+[slllscrd]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-LL-Length-Search-Count
+[dllid]: https://github.com/JoanaMota/LearnCPP/wiki/Doubly-Linked-List-Insertion-Deletion
+[dlllrrd]: https://github.com/JoanaMota/LearnCPP/wiki/DLL-Remove-Duplicates-Length-Reverse
+[cllid]: https://github.com/JoanaMota/LearnCPP/wiki/Circular-Linked-List-Insertion-Deletion
+[mi]: https://github.com/JoanaMota/LearnCPP/wiki/Multiple-Inheritance
+[auto]: https://github.com/JoanaMota/LearnCPP/wiki/Auto
+[efl]: https://github.com/JoanaMota/LearnCPP/wiki/Enhanced-For-Loop
+[ntc]: https://github.com/JoanaMota/LearnCPP/wiki/Nested-Template-Classes
+[rb]: https://github.com/JoanaMota/LearnCPP/wiki/Ring-Buffer
+[iterableclasses]: https://github.com/JoanaMota/LearnCPP/wiki/Iterable-Classes
+[initialization]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#initialization
+[initializerlists]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#initializer-lists
+[objectinitialization]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#object-initialization-default-and-delete
