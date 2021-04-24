@@ -57,6 +57,14 @@
   - [Initialization C++98 vs C++11][initialization]
   - [Initializer Lists][initializerlists]
   - [Object Initialization, Default and Delete][objectinitialization]
+  - [Delegating Constructors][delegatingconstructors]
+  - [Lambda Expressions][lambdaexpressions]
+  - [The Standard Function Type][thestandardfunctiontype]
+  - [Return Value Optimization][returnvalueoptimization]
+  - [Constructors and Memory][constructorsmemory]
+  - [RValues and LValues][rvalueslvalues]
+    - [LValue References][lvaluereferences]
+    - [RValue References][rvaluereferences]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 [vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
@@ -101,3 +109,11 @@
 [initialization]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#initialization
 [initializerlists]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#initializer-lists
 [objectinitialization]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#object-initialization-default-and-delete
+[delegatingconstructors]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#delegating-constructors
+[lambdaexpressions]: https://github.com/JoanaMota/LearnCPP/wiki/Lambda-Expressions
+[thestandardfunctiontype]: https://github.com/JoanaMota/LearnCPP/wiki/Standard-Function-Type
+[returnvalueoptimization]: https://github.com/JoanaMota/LearnCPP/wiki/Return-Value-Optimization
+[constructorsmemory]: https://github.com/JoanaMota/LearnCPP/wiki/Return-Value-Optimization#constructors-and-memory
+[rvalueslvalues]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References
+[lvaluereferences]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#lvalue-references
+[rvaluereferences]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#rvalue-references
