@@ -6,11 +6,11 @@
 int value = 7;
 ```
 
-`value`: **LValue** because it's on the Left.
+`value` : **LValue** because it's on the Left.
 
-`7`: **RValue** because it's on the Right.
+`7` : **RValue** because it's on the Right.
 
-In C++ **LValue** is basically anything you can take the address of. **RValues** on the other hand you cannot take the address.
+In C++ **LValue** is basically anything that you can take the address of. **RValues** on the other hand you cannot take the address.
 
 For example:
 
@@ -19,11 +19,11 @@ int *pValue1 = &value; // value is an LValue because you an take its address
 // int *pValue2 = &7; // Does not work because 7 is an RValue
 ```
 
-`++value`: Is an **LValue**.
+`++value` : Is an **LValue**.
 
-`value++`: Is an **RValue**, because it need to create a copy of the value in the middle.
+`value++` : Is an **RValue**, because it needs to create a copy of the value in the middle.
 
-`test()`: A return value from a functions is an **RValue**.
+`test()` : A return value from a functions is an **RValue**.
 
 ## LValue References
 
@@ -46,7 +46,7 @@ In this case since a function returns always an **RValue** this should not work 
 
 ## RValue References
 
-**RValue** References are only introduced in C++11. A Reverence to an **RValue** can be created like this:
+**RValue** References are only introduced in C++11. A Reference to an **RValue** can be created like this:
 
 ```cpp
 CTest &&rTest = Test();
