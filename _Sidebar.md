@@ -65,6 +65,12 @@
   - [RValues and LValues][rvalueslvalues]
     - [LValue References][lvaluereferences]
     - [RValue References][rvaluereferences]
+  - Casting
+    - [Static Cast][staticcast]
+    - [Dynamic Cast][dynamiccast]
+    - [Reinterpret Cast][reinterpretcast]
+  - [Perfect Forwarding][perfectforwarding]
+  - [Bind][bind]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 [vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
@@ -112,8 +118,13 @@
 [delegatingconstructors]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#delegating-constructors
 [lambdaexpressions]: https://github.com/JoanaMota/LearnCPP/wiki/Lambda-Expressions
 [thestandardfunctiontype]: https://github.com/JoanaMota/LearnCPP/wiki/Standard-Function-Type
-[returnvalueoptimization]: https://github.com/JoanaMota/LearnCPP/wiki/Return-Value-Optimization
-[constructorsmemory]: https://github.com/JoanaMota/LearnCPP/wiki/Return-Value-Optimization#constructors-and-memory
+[returnvalueoptimization]: https://github.com/JoanaMota/LearnCPP/wiki/Constructores
+[constructorsmemory]: https://github.com/JoanaMota/LearnCPP/wiki/Constructores#constructors-and-memory
 [rvalueslvalues]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References
 [lvaluereferences]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#lvalue-references
 [rvaluereferences]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#rvalue-references
+[staticcast]: https://github.com/JoanaMota/LearnCPP/wiki/Casting#static-cast
+[dynamiccast]: https://github.com/JoanaMota/LearnCPP/wiki/Casting#dynamic-cast
+[reinterpretcast]: https://github.com/JoanaMota/LearnCPP/wiki/Casting#reinterpret-cast
+[perfectforwarding]: https://github.com/JoanaMota/LearnCPP/wiki/Perfect-Forwarding
+[bind]: https://github.com/JoanaMota/LearnCPP/wiki/Bind
