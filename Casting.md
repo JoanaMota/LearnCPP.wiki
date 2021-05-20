@@ -61,9 +61,9 @@ This type of cast is not much used.
 ```cpp
 CBrother brother;
 CParent *pParent = &brother;
-CSister *pSister = dynamic_cast<CSister *>(pParent);
+CSister *pSister = reinterpret_cast<CSister *>(pParent);
 ```
 
-`reinterpret_cast` does a binary cast from one pointer to another, so it can cast almost anything to another but sometimes it does not make much since.
+`reinterpret_cast` does a binary cast from one pointer to another, so it can cast almost anything to another but sometimes it does not make much sense.
 
 `reinterpret_cast` can be used when neither `static_cast` nor `dynamic_cast` work, for example when casting a subclass to another subclass, but this should be handled with care. : warning:
