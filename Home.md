@@ -84,6 +84,6 @@ My implementation of the exercises from the Udemy Course - Learn Advanced C++ Pr
   - [Perfect Forwarding](https://github.com/JoanaMota/LearnCPP/wiki/Perfect-Forwarding)
   - [Bind](https://github.com/JoanaMota/LearnCPP/wiki/Bind)
   - Pointers
-    - [Normal Pointer](https://github.com/JoanaMota/LearnCPP/wiki/Pointers)
+    - [Normal Pointers](https://github.com/JoanaMota/LearnCPP/wiki/Pointers#pointers)
     - [Unique Pointers](https://github.com/JoanaMota/LearnCPP/wiki/Pointers#unique-pointers)
     - [Shared Pointers](https://github.com/JoanaMota/LearnCPP/wiki/Pointers#shared-pointers)

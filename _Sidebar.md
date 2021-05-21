@@ -72,7 +72,7 @@
   - [Perfect Forwarding][perfectforwarding]
   - [Bind][bind]
   - Pointers
-    - [Normal Pointer][normalpointer]
+    - [Normal Pointers][normalpointers]
     - [Unique Pointers][uniquepointers]
     - [Shared Pointers][sharedpointers]
 
@@ -132,6 +132,6 @@
 [reinterpretcast]: https://github.com/JoanaMota/LearnCPP/wiki/Casting#reinterpret-cast
 [perfectforwarding]: https://github.com/JoanaMota/LearnCPP/wiki/Perfect-Forwarding
 [bind]: https://github.com/JoanaMota/LearnCPP/wiki/Bind
-[normalpointer]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers
+[normalpointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#pointers
 [uniquepointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#unique-pointers
 [sharedpointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#shared-pointers

@@ -14,7 +14,7 @@ int main()
 }
 ```
 
-## Output:
+### Output:
 
 ```
 Constructing 0
@@ -34,7 +34,7 @@ int main()
 }
 ```
 
-## Output:
+### Output:
 
 ```
 Constructing 0
@@ -71,7 +71,7 @@ int main()
 
 `auto_ptr` is the same as `unique_ptr` but `unique_ptr` is the one used after C++11. Also you cannot use `auto_prt` in arrays
 
-## Exercise Expected Output
+### Exercise Expected Output
 
 ```
 7
@@ -114,7 +114,7 @@ int main()
 } // pTest1 is destructed here
 ```
 
-## Output:
+### Output:
 
 ```
 Constructing 1
@@ -141,7 +141,7 @@ int main()
 } // pTest1 is destructed here and now also pTest2 because pTest3 is only destructed here
 ```
 
-## Output:
+### Output:
 
 ```
 Constructing 1
