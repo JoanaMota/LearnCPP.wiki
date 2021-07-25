@@ -42,6 +42,7 @@
   - Singly Linked List
     - [SLL Insertion and Deletion][sllid]
     - [SLL Length, Search, Count and Remove Duplicates][slllscrd]
+    - [SLL Reverse and Segregate][sllrs]
   - Doubly Linked List
     - [DLL Insertion and Deletion][dllid]
     - [DLL Length, Reverse and Remove Duplicates][dlllrrd]
@@ -94,7 +95,6 @@
 [tf]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions
 [tc]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Classes
 [tfti]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Functions-and-Type-Inference
-[tfti]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
 [ta]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Arguments
 [ts]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Specialization
 [tpes]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Partial-And-Explicit-Specialization
@@ -107,6 +107,7 @@
 [ll]: https://github.com/JoanaMota/LearnCPP/wiki/Linked-List-Intro
 [sllid]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-Linked-List-Insertion-Deletion
 [slllscrd]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-LL-Length-Search-Count
+[sllrs]: https://github.com/JoanaMota/LearnCPP/wiki/Singly-LL-Reversing-Segregate
 [dllid]: https://github.com/JoanaMota/LearnCPP/wiki/Doubly-Linked-List-Insertion-Deletion
 [dlllrrd]: https://github.com/JoanaMota/LearnCPP/wiki/DLL-Remove-Duplicates-Length-Reverse
 [cllid]: https://github.com/JoanaMota/LearnCPP/wiki/Circular-Linked-List-Insertion-Deletion
