@@ -2,7 +2,7 @@
 
 [Home][home]
 
-- The Standard Template Library (STL)
+- The Standard Template Library (STL) Data Structures
   - [Vectors][vectors]
     - Vectors and Memory
     - 2D Vectors
