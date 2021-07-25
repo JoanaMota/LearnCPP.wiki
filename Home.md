@@ -2,7 +2,7 @@
 
 My implementation of the exercises from the Udemy Course - Learn Advanced C++ Programming and also some of my personal notes and thoughts.
 
-- The Standard Template Library (STL)
+- The Standard Template Library (STL) Data Structures
 
   - [Vectors](https://github.com/JoanaMota/LearnCPP/wiki/Vectors)
     - Vectors and Memory
