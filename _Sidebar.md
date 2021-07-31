@@ -12,7 +12,7 @@
     - Custom objects as Map keys
     - Multimap
   - [Sets][sets]
-  - [Stacks and queues][stacksqueues]
+  - [Stacks and Queues][stacksqueues]
   - [Sorting Vectors, Deque and Friend][sortingvector]
   - [STL complex data types][complexdata]
 - Operator Overloading

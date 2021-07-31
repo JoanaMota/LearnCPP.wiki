@@ -1,7 +1,5 @@
 # Learn Advanced C++
 
-My implementation of the exercises from the Udemy Course - Learn Advanced C++ Programming and also some of my personal notes and thoughts.
-
 - The Standard Template Library (STL) Data Structures
 
   - [Vectors](https://github.com/JoanaMota/LearnCPP/wiki/Vectors)
@@ -13,7 +11,7 @@ My implementation of the exercises from the Udemy Course - Learn Advanced C++ Pr
     - Custom objects as Map keys
     - Multimap
   - [Sets](https://github.com/JoanaMota/LearnCPP/wiki/Sets)
-  - [Stacks and queues](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
+  - [Stacks and Queues](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
   - [Sorting Vectors, Deque and Friend](https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend)
   - [STL complex data types](https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types)
 

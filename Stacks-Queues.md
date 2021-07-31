@@ -6,17 +6,37 @@
 
 `top` to access the top element(the last one in)
 
+```cpp
+std::stack<CTest> testStack;
+
+testStack.push(CTest("Mike"));
+std::cout << testStack.size() << std::endl;
+testStack.pop(); // Destroys last object
+CTest test1 = testStack.top();
+```
+
 **Queue - FIFO** (First In First Out)
 
 `front` to access the first element(first in)
 
-`back` to access the last element(last in) 
+`back` to access the last element(last in)
+
+```cpp
+std::queue<CTest> testQueue;
+
+testQueue.push(CTest("Mike"));
+std::cout << testQueue.size() << std::endl;
+testQueue.pop(); // Destroys last object
+CTest test2 = testQueue.front();
+CTest test3 = testQueue.back();
+```
 
 For both:
 
 `push` and `pop` to add and remove elements respectively (destroys the element).
 
 Expected Output:
+
 ```
 ------STACK------
 Object Mike created
