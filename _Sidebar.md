@@ -15,6 +15,7 @@
   - [Stacks and Queues][stacksqueues]
   - [Sorting Vectors, Deque and Friend][sortingvector]
   - [STL complex data types][complexdata]
+  - [Tuples][tuples]
 - Operator Overloading
   - [Assignment Operator Overloading][ooassignment]
   - [Left Bit Shift Operator Overloading][oobitshift]
@@ -85,6 +86,7 @@
 [stacksqueues]: https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues
 [sortingvector]: https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend
 [complexdata]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types
+[tuples]: https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/tuples.cpp
 [ooassignment]: https://github.com/JoanaMota/LearnCPP/wiki/Assignment-Operator-Overloading
 [oobitshift]: https://github.com/JoanaMota/LearnCPP/wiki/Left-Bit-Shift-Overloading
 [complexnumbers]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Number-Class
