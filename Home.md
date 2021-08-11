@@ -60,6 +60,7 @@
     - [CLL Insertion and Deletion](https://github.com/JoanaMota/LearnCPP/wiki/Circular-Linked-List-Insertion-Deletion)
 
 - Other Topics
+
   - [Multiple Inheritance](https://github.com/JoanaMota/LearnCPP/wiki/Multiple-Inheritance)
   - [`auto` Keyword](https://github.com/JoanaMota/LearnCPP/wiki/Auto)
   - [Enhanced `for` Loop](https://github.com/JoanaMota/LearnCPP/wiki/Enhanced-For-Loop)
@@ -87,3 +88,7 @@
     - [Normal Pointers](https://github.com/JoanaMota/LearnCPP/wiki/Pointers#pointers)
     - [Unique Pointers](https://github.com/JoanaMota/LearnCPP/wiki/Pointers#unique-pointers)
     - [Shared Pointers](https://github.com/JoanaMota/LearnCPP/wiki/Pointers#shared-pointers)
+  - [Compiler Optimization](https://github.com/JoanaMota/LearnCPP/wiki/Compiler-Optimization)
+
+- Algorithms
+  - [Reverse Vector](https://github.com/JoanaMota/LearnCPP/wiki/Reverse-Vector)

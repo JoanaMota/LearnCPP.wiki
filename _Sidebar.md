@@ -77,6 +77,9 @@
     - [Normal Pointers][normalpointers]
     - [Unique Pointers][uniquepointers]
     - [Shared Pointers][sharedpointers]
+  - [Compiler Optimization][co]
+- Algorithms
+  - [Reverse Vector][rv]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 [vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
@@ -138,3 +141,5 @@
 [normalpointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#pointers
 [uniquepointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#unique-pointers
 [sharedpointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#shared-pointers
+[co]: (https://github.com/JoanaMota/LearnCPP/wiki/Compiler-Optimization)
+[rv]: (https://github.com/JoanaMota/LearnCPP/wiki/Reverse-Vector)
