@@ -141,5 +141,5 @@
 [normalpointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#pointers
 [uniquepointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#unique-pointers
 [sharedpointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#shared-pointers
-[co]: (https://github.com/JoanaMota/LearnCPP/wiki/Compiler-Optimization)
-[rv]: (https://github.com/JoanaMota/LearnCPP/wiki/Reverse-Vector)
+[co]: https://github.com/JoanaMota/LearnCPP/wiki/Compiler-Optimization
+[rv]: https://github.com/JoanaMota/LearnCPP/wiki/Reverse-Vector
