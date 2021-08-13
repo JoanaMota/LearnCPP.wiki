@@ -67,3 +67,5 @@ check(test1);       // LValue function!
 check(testClass()); // RValue function!
 check(CTest());     // RValue function!
 ```
+
+**RValue** References are used for Move Semantics. Move semantics allows you to avoid unnecessary copies when working with temporary objects that are about to evaporate, and whose resources can safely be taken from that temporary object and used by another.
