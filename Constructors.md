@@ -45,6 +45,27 @@ Even with the optimization we have this copying is still inefficient. However, C
 
 [Checkout the code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/19_constructors_and_memory.cpp) to see an example on how to handle the memory of an array, that can be initialized within the Default Constructor, Parameterized Constructor, Copy Constructor and Assignment Operator, and how to correctly delete the memory on the Destructor.
 
+# Copy Constructors
+
+[Checkout the code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/19_constructors_and_memory.cpp)
+
+Member function that initializes an object using another object of the same class.
+
+```cpp
+CTest(const CTest &f_other)
+{
+    m_pBuffer = new int[SIZE]{}; // initialize all to zero
+    memcpy(m_pBuffer, f_other.m_pBuffer, SIZE * sizeof(int));
+}
+```
+
+A call to the Copy Constructor can happen in any of the following 4 scenarios when:
+
+- The compiler generates a temporary object
+- An object is constructed or based on some another object of the same class
+- An object of the class is returned by value
+- An object of the class is passed (i.e., to a function) by value as an argument
+
 # Move Constructors
 
 [Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/23_move_constructores_move_assignment_operrator.cpp)

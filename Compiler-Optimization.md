@@ -27,3 +27,5 @@ volatile tells the compiler that,
     So O you ignorant, stop playing an all-knowing god, and don't dare touch the code where I'm present. Okay?"
 
 ```
+
+## [Copy Elision](https://github.com/JoanaMota/LearnCPP/wiki/Constructores#return-value-optimization)
