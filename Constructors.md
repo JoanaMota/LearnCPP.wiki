@@ -68,7 +68,7 @@ A call to the Copy Constructor can happen in any of the following 4 scenarios wh
 
 # Move Constructors
 
-[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/23_move_constructors_move_assignment_operrator.cpp)
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/23_move_constructors_move_assignment_operator.cpp)
 
 ```cpp
 CTest(CTest &&f_other)
