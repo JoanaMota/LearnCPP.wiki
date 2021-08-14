@@ -104,7 +104,7 @@
 [ts]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Specialization
 [tpes]: https://github.com/JoanaMota/LearnCPP/wiki/Template-Partial-And-Explicit-Specialization
 [vf]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Functions
-[vdccc]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Destructore-Constructores-Copy-Constructors
+[vdccc]: https://github.com/JoanaMota/LearnCPP/wiki/Virtual-Destructors-Constructors-Copy-Constructors
 [rtti]: https://github.com/JoanaMota/LearnCPP/wiki/Run-Time-Type-Information-RTTI
 [fp]: https://github.com/JoanaMota/LearnCPP/wiki/Function-Pointers
 [acpvf]: https://github.com/JoanaMota/LearnCPP/wiki/Abstract-Classes-Pure-Virtual-Functions
@@ -128,8 +128,8 @@
 [delegatingconstructors]: https://github.com/JoanaMota/LearnCPP/wiki/Initialization#delegating-constructors
 [lambdaexpressions]: https://github.com/JoanaMota/LearnCPP/wiki/Lambda-Expressions
 [thestandardfunctiontype]: https://github.com/JoanaMota/LearnCPP/wiki/Standard-Function-Type
-[returnvalueoptimization]: https://github.com/JoanaMota/LearnCPP/wiki/Constructores
-[constructorsmemory]: https://github.com/JoanaMota/LearnCPP/wiki/Constructores#constructors-and-memory
+[returnvalueoptimization]: https://github.com/JoanaMota/LearnCPP/wiki/Constructors
+[constructorsmemory]: https://github.com/JoanaMota/LearnCPP/wiki/Constructors#constructors-and-memory
 [rvalueslvalues]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References
 [lvaluereferences]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#lvalue-references
 [rvaluereferences]: https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#rvalue-references

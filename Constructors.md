@@ -39,7 +39,7 @@ Destructor
 
 The Copy Constructor is called when pushing back an object to the vector.
 
-Even with the optimization we have this copying is still inefficient. However, C++ 11 actually solves this problem using something called **[RValue References](https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#rvalue-references), [Move Constructors](https://github.com/JoanaMota/LearnCPP/wiki/Constructores#move-constructors) and [Move Assignment Operators](https://github.com/JoanaMota/LearnCPP/wiki/Constructores#move-assignment-operators)**.
+Even with the optimization we have this copying is still inefficient. However, C++ 11 actually solves this problem using something called **[RValue References](https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#rvalue-references), [Move Constructors](https://github.com/JoanaMota/LearnCPP/wiki/Constructors#move-constructors) and [Move Assignment Operators](https://github.com/JoanaMota/LearnCPP/wiki/Constructors#move-assignment-operators)**.
 
 # Constructors and Memory
 
@@ -68,7 +68,7 @@ A call to the Copy Constructor can happen in any of the following 4 scenarios wh
 
 # Move Constructors
 
-[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/23_move_constructores_move_assignment_operrator.cpp)
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/23_move_Constructors_move_assignment_operrator.cpp)
 
 ```cpp
 CTest(CTest &&f_other)
@@ -94,7 +94,7 @@ This way the input of a Move Constructor is a temporary object which we just wan
 
 # Move Assignment Operators
 
-[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/23_move_constructores_move_assignment_operrator.cpp)
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/23_move_Constructors_move_assignment_operrator.cpp)
 
 Looks a lot like the [normal assignment operator `=`](https://github.com/JoanaMota/LearnCPP/wiki/Assignment-Operator-Overloading) and it also returns a reference to the class. However, instead of receiving a const [LValue Reference](https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#lvalue-references) it receives a mutable [RValue References](https://github.com/JoanaMota/LearnCPP/wiki/RValue-LValue-References#rvalue-references).
 
