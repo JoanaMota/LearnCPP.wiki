@@ -80,6 +80,7 @@
   - [Compiler Optimization][co]
 - Algorithms
   - [Reverse Vector][rv]
+  - [Recursion][recursion]
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 [vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
@@ -143,3 +144,4 @@
 [sharedpointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#shared-pointers
 [co]: https://github.com/JoanaMota/LearnCPP/wiki/Compiler-Optimization
 [rv]: https://github.com/JoanaMota/LearnCPP/wiki/Reverse-Vector
+[recursion]: https://github.com/JoanaMota/LearnCPP/wiki/Recursion
