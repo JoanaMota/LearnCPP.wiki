@@ -2,7 +2,7 @@
 
 **Time complexity:** O(n)
 
-[Checkout a code example here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/reverse_vector.cpp)
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Arrays_Vectors/reverse_vector.cpp)
 
 ## Using `std::reverse`
 
