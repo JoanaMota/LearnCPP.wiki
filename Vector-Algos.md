@@ -1,6 +1,6 @@
 # Reverse `vector`
 
-**Time complexity: O(n)**
+**Time complexity:** O(n)
 
 [Checkout a code example here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/reverse_vector.cpp)
 
@@ -89,3 +89,90 @@ std::transform(data.begin(), mid,
                     return x;
                 });
 ```
+
+# Contain Duplicates `vector`
+
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Arrays_Vectors/contains_duplicates_vector.cpp)
+
+```cpp
+bool containsDuplicates(std::vector<int> &nums)
+{
+    std::unordered_map<int, int> equals;
+    for (int i = 0; i < nums.size(); ++i)
+    {
+        if (equals[nums[i]] != 0)
+            return true;
+
+        equals[nums[i]] = 1;
+    }
+    return false;
+}
+```
+
+**Time complexity:** O(2n)
+
+**Space complexity:** O(n)
+
+# Remove Duplicates `vector`
+
+## Sorted:
+
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Arrays_Vectors/remove_duplicates_sorted_vector.cpp)
+
+```cpp
+int removeDuplicates(std::vector<int> &nums)
+{
+    int back = 0;
+    for (int front = 1; front < nums.size(); front++)
+    {
+        if (nums[front] != nums[back])
+        {
+            back++;
+            nums[back] = nums[front];
+        }
+    }
+    return back + 1;
+}
+```
+
+**Time complexity:** O(n) Assume that n is the length of array. Each of i and j traverses at most n steps.
+
+**Space complexity:** O(1)
+
+### STD Algorithms
+
+```cpp
+int removeDuplicatesSTL(std::vector<int> &nums)
+{
+  nums.erase(std::unique(nums.begin(), nums.end()), nums.end());
+  return nums.size();
+}
+```
+
+**Time complexity:** O(n^2)
+
+**Space complexity:** O(1)
+
+# Only Single Number `vector`
+
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Arrays_Vectors/single_number.cpp)
+
+```cpp
+int singleNumber(std::vector<int> &nums)
+{
+    int result = nums[0];
+    for (int i = 1; i < nums.size(); i++)
+    {
+        result = result ^ nums[i];
+    }
+    return result;
+}
+```
+
+**Time complexity:** O(n)
+
+**Space complexity:** O(1)
+
+The `^` (bitwise `XOR`) takes two numbers as operands and does `XOR` on every bit of two numbers. The result of `XOR` is 1 if the two bits are different.
+
+Since there is only one single number if we apply `XOR` element by element the duplicates will cancel each other out.
