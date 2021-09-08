@@ -78,11 +78,14 @@
     - [Unique Pointers][uniquepointers]
     - [Shared Pointers][sharedpointers]
   - [Compiler Optimization][co]
-- Algorithms
-  - [Reverse `vector`][rv]
-  - [Contain Duplicates `vector`][containduplicates]
-  - [Remove Duplicates `vector`][removeduplicates]
-  - [Recursion][recursion]
+- [Algorithms][algo]
+  - Arrays and Vectors
+    - [Reverse `vector`][rv]
+    - [Contain Duplicates `vector`][containduplicates]
+    - [Remove Duplicates `vector`][removeduplicates]
+    - [Recursion][recursion]
+  - Strings and Chars
+  - Linked Lists
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 [vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
@@ -145,6 +148,7 @@
 [uniquepointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#unique-pointers
 [sharedpointers]: https://github.com/JoanaMota/LearnCPP/wiki/Pointers#shared-pointers
 [co]: https://github.com/JoanaMota/LearnCPP/wiki/Compiler-Optimization
+[algo]: https://github.com/JoanaMota/LearnCPP/wiki/Algorithms
 [rv]: https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#reverse-vector
 [recursion]: https://github.com/JoanaMota/LearnCPP/wiki/Recursion
 [containduplicates]: https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#contain-duplicates-vector
