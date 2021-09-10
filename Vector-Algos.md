@@ -2,7 +2,7 @@
 
 **Time complexity:** O(n)
 
-[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Arrays_Vectors/reverse_vector.cpp)
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/reverse_vector.cpp)
 
 ## Using `std::reverse`
 
@@ -92,7 +92,7 @@ std::transform(data.begin(), mid,
 
 # Contain Duplicates `vector`
 
-[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Arrays_Vectors/contains_duplicates_vector.cpp)
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/contains_duplicates_vector.cpp)
 
 ```cpp
 bool containsDuplicates(std::vector<int> &nums)
@@ -117,7 +117,7 @@ bool containsDuplicates(std::vector<int> &nums)
 
 ## Sorted:
 
-[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Arrays_Vectors/remove_duplicates_sorted_vector.cpp)
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/remove_duplicates_sorted_vector.cpp)
 
 ```cpp
 int removeDuplicates(std::vector<int> &nums)
@@ -155,7 +155,7 @@ int removeDuplicatesSTL(std::vector<int> &nums)
 
 # Only Single Number `vector`
 
-[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Arrays_Vectors/single_number.cpp)
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/single_number.cpp)
 
 ```cpp
 int singleNumber(std::vector<int> &nums)
