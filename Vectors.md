@@ -1,7 +1,12 @@
 # Vectors and Memory `std::vector`
+
 [Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/2_Vectors_and_Memory.cpp)
 
 [Vector in C++ STL](https://www.geeksforgeeks.org/vector-in-cpp-stl/)
+
+Vectors are simply arrays which have wrapped grow/shrink functions.
+
+Unlike static arrays, which are always of a fixed size, vectors can be grown. This can be done either explicitly or by adding more data. In order to do this efficiently, **the typical vector implementation grows by doubling its allocated space (rather than incrementing it) and often has more space allocated to it at any one time than it needs.** This is because reallocating memory is usually an expensive operation.
 
 `size()` - Number of elements. **Resize** updates the vector size up or down
 

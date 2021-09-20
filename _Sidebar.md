@@ -2,7 +2,7 @@
 
 [Home][home]
 
-- The Standard Template Library (STL) Data Structures
+- The Standard Template Library (STL) Containers
   - [Vectors][vectors]
     - Vectors and Memory
     - 2D Vectors
@@ -12,8 +12,7 @@
     - Custom objects as Map keys
     - Multimap
   - [Sets][sets]
-  - [Stacks and Queues][stacksqueues]
-  - [Sorting Vectors, Deque and Friend][sortingvector]
+  - [Stacks, Queues and Deques][stacksqueues]
   - [STL complex data types][complexdata]
   - [Tuples][tuples]
 - Operator Overloading
@@ -78,8 +77,10 @@
     - [Unique Pointers][uniquepointers]
     - [Shared Pointers][sharedpointers]
   - [Compiler Optimization][co]
+- [Data Structures][ds]
 - [Algorithms][algo]
   - Arrays and Vectors
+    - [Sorting `vector`][sortingvector]
     - [Reverse `vector`][rv]
     - [Contain Duplicates `vector`][containduplicates]
     - [Remove Duplicates `vector`][removeduplicates]
@@ -95,7 +96,7 @@
 [stacksqueues]: https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues
 [sortingvector]: https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend
 [complexdata]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types
-[tuples]: https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/tuples.cpp
+[tuples]: https://github.com/JoanaMota/LearnCPP/wiki/Tuples
 [ooassignment]: https://github.com/JoanaMota/LearnCPP/wiki/Assignment-Operator-Overloading
 [oobitshift]: https://github.com/JoanaMota/LearnCPP/wiki/Left-Bit-Shift-Overloading
 [complexnumbers]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Number-Class
@@ -153,3 +154,4 @@
 [recursion]: https://github.com/JoanaMota/LearnCPP/wiki/Recursion
 [containduplicates]: https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#contain-duplicates-vector
 [removeduplicates]: https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#remove-duplicates-vector
+[ds]: https://github.com/JoanaMota/LearnCPP/wiki/Data-Structures

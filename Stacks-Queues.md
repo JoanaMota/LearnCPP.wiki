@@ -1,10 +1,16 @@
-# Stacks `std::stack` and Queues `std::queue`
+# Stacks, Queues and Deques
+
+Can be implemented with both linked-lists and vectors, however, the STL (Standard Template Library) also provides implementations for both stacks and queues as container adaptors, and deque as a sequence container.
 
 [Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/10_stacks_and_queus.cpp)
 
-**Stack - LIFO** (Last In First Out)
+## Stack - LIFO (Last In, First Out) `std::stack`
 
-`top` to access the top element(the last one in)
+![](images/stack.png)
+
+> #include <stack>
+
+`top` to access the top element(the last one in) (O(1))
 
 ```cpp
 std::stack<CTest> testStack;
@@ -15,11 +21,15 @@ testStack.pop(); // Destroys last object
 CTest test1 = testStack.top();
 ```
 
-**Queue - FIFO** (First In First Out)
+## Queue - FIFO (First In, First Out) `std::queue`
 
-`front` to access the first element(first in)
+![](images/queue.png)
 
-`back` to access the last element(last in)
+> #include <queue>
+
+`front` to access the first element(first in) (O(1)).
+
+`back` to access the last element(last in) (O(1)).
 
 ```cpp
 std::queue<CTest> testQueue;
@@ -33,87 +43,43 @@ CTest test3 = testQueue.back();
 
 For both:
 
-`push` and `pop` to add and remove elements respectively (destroys the element).
+`push(val)` and `pop` to add and remove elements respectively (destroys the element) (O(1)).
 
-Expected Output:
+`emplace` to add new elements without creating a copy of the object to add to the container.
 
-```
-------STACK------
-Object Mike created
-Object Mike destroyed
-Object Joana created
-Object Joana destroyed
-Object Joao created
-Object Joao destroyed
-Object Miguel created
-Object Miguel destroyed
-Object Sara created
-Object Sara destroyed
-Object John created
-Object John destroyed
-Object Sue created
-Object Sue destroyed
-Stack size: 7
+## Deque `std::deque`
 
-Object Sue destroyed
-Stack size: 6
-John
-Stack size: 6
+![](images/deque.png)
 
---Iterate through stack--
-John
-Object John destroyed
-Sara
-Object Sara destroyed
-Miguel
-Object Miguel destroyed
-Joao
-Object Joao destroyed
-Joana
-Object Joana destroyed
-Mike
-Object Mike destroyed
---END Iterate through stack--
-------QUEUE------
-Object Mike created
-Object Mike destroyed
-Object Joana created
-Object Joana destroyed
-Object Joao created
-Object Joao destroyed
-Object Miguel created
-Object Miguel destroyed
-Object Sara created
-Object Sara destroyed
-Object John created
-Object John destroyed
-Object Sue created
-Object Sue destroyed
-Stack size: 7
-Front element of the queue: Mike
-Back element of the queue: Sue
+> #include <bits/stdc++.h>
 
-Object Mike destroyed
-Stack size: 6
-Joana
-Stack size: 6
+Similar to both `std::stack` and `std::queue` but you can access both ends. It's also revered a **D**ouble **E**nded **Que**ues.
 
---Iterate through stack--
-Joana
-Object Joana destroyed
-Joao
-Object Joao destroyed
-Miguel
-Object Miguel destroyed
-Sara
-Object Sara destroyed
-John
-Object John destroyed
-Sue
-Object Sue destroyed
---END Iterate through stack--
-Object Joana destroyed
-Object John destroyed
+`front` to access the first element(first in) (O(1)).
+
+`back` to access the last element(last in) (O(1)).
+
+`push_front(val)`/`pop_front` to add/remove elements to the beginning O(1).
+
+`push_back(val)`/`pop_back` to add/remove elements to the end O(1).
+
+`emplace_front(obj)`/`emplace_back(obj)` to add new elements O(1).
+
+`insert(itr, val)` to insert element in the middle O(n).
+
+```cpp
+std::deque<int>::iterator it = dq.begin();
+++it;
+it = dq.insert(it, 105);
 ```
 
-[Shallow vs. deep copying](https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/)
+:warning: It's also similar to vector since elements can be accessed through iterators.
+
+```cpp
+for (int val : dq)
+    std::cout << val << " ";
+```
+
+As opposed to `std::vector`, the elements of a deque are not stored contiguously, typical implementations use a sequence of individually allocated fixed-size arrays, with additional bookkeeping, which means indexed access to deque must perform two pointer dereferences, compared to vector's indexed access which performs only one.
+
+The storage of a deque is automatically expanded and contracted as needed. Expansion of a deque is cheaper than the expansion of a `std::vector` because it does not involve copying of the existing elements to a new memory location. On the other hand, deques typically have large minimal memory cost; a deque holding just one element has to allocate its full internal array (e.g. 8 times the object size on 64-bit libstdc++; 16 times the object size or 4096 bytes, whichever is larger, on 64-bit libc++).

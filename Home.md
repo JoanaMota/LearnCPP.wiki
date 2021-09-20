@@ -1,6 +1,6 @@
 # Learn Advanced C++
 
-- The Standard Template Library (STL) Data Structures
+- The Standard Template Library (STL) Containers
 
   - [Vectors](https://github.com/JoanaMota/LearnCPP/wiki/Vectors)
     - Vectors and Memory
@@ -11,12 +11,11 @@
     - Custom objects as Map keys
     - Multimap
   - [Sets](https://github.com/JoanaMota/LearnCPP/wiki/Sets)
-  - [Stacks and Queues](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
-  - [Sorting Vectors, Deque and Friend](https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend)
+  - [Stacks, Queues and Deques](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
   - [STL complex data types](https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types)
-  - [Tuples](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/tuples.cpp)
+  - [Tuples](https://github.com/JoanaMota/LearnCPP/wiki/Tuples)
 
-- Operating Overloading
+- Operator Overloading
 
   - [Overloading the assignment operator `=`](https://github.com/JoanaMota/LearnCPP/wiki/Assignment-Operator-Overloading)
   - [Overloading left bit shift `<<`](https://github.com/JoanaMota/LearnCPP/wiki/Left-Bit-Shift-Overloading)
@@ -90,8 +89,12 @@
     - [Shared Pointers](https://github.com/JoanaMota/LearnCPP/wiki/Pointers#shared-pointers)
   - [Compiler Optimization](https://github.com/JoanaMota/LearnCPP/wiki/Compiler-Optimization)
 
+- [Data Structures](https://github.com/JoanaMota/LearnCPP/wiki/Data-Structures)
+
 - [Algorithms](https://github.com/JoanaMota/LearnCPP/wiki/Algorithms)
+
   - Arrays and Vectors
+    - [Sorting `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend)
     - [Reverse `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#reverse-vector)
     - [Contain Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#contain-duplicates-vector)
     - [Remove Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#remove-duplicates-vector)
