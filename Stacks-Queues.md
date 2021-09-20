@@ -8,7 +8,7 @@ Can be implemented with both linked-lists and vectors, however, the STL (Standar
 
 ![](images/stack.png)
 
-> #include <stack>
+> `#include <stack>`
 
 `top` to access the top element(the last one in) (O(1))
 
@@ -25,7 +25,7 @@ CTest test1 = testStack.top();
 
 ![](images/queue.png)
 
-> #include <queue>
+> `#include <queue>`
 
 `front` to access the first element(first in) (O(1)).
 
@@ -51,7 +51,7 @@ For both:
 
 ![](images/deque.png)
 
-> #include <bits/stdc++.h>
+> `#include <bits/stdc++.h>`
 
 Similar to both `std::stack` and `std::queue` but you can access both ends. It's also revered a **D**ouble **E**nded **Que**ues.
 
