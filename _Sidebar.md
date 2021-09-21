@@ -7,14 +7,11 @@
     - Vectors and Memory
     - 2D Vectors
   - [Lists][lists]
-  - [Maps][maps]
-    - Custom objects as Map values
-    - Custom objects as Map keys
-    - Multimap
+  - [Sets, Maps, Multisets and Multimaps][setsmaps]
   - [Sets][sets]
   - [Stacks, Queues and Deques][stacksqueues]
-  - [STL complex data types][complexdata]
   - [Tuples][tuples]
+  - [STL complex data types][complexdata]
 - Operator Overloading
   - [Assignment Operator Overloading][ooassignment]
   - [Left Bit Shift Operator Overloading][oobitshift]
@@ -91,8 +88,7 @@
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
 [vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
 [lists]: https://github.com/JoanaMota/LearnCPP/wiki/Lists
-[maps]: https://github.com/JoanaMota/LearnCPP/wiki/Maps
-[sets]: https://github.com/JoanaMota/LearnCPP/wiki/Sets
+[setsmaps]: https://github.com/JoanaMota/LearnCPP/wiki/Sets-Maps
 [stacksqueues]: https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues
 [sortingvector]: https://github.com/JoanaMota/LearnCPP/wiki/Sorting-Vectors-Deque-Friend
 [complexdata]: https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types

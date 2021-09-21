@@ -6,14 +6,10 @@
     - Vectors and Memory
     - 2D Vectors
   - [Lists](https://github.com/JoanaMota/LearnCPP/wiki/Lists)
-  - [Maps](https://github.com/JoanaMota/LearnCPP/wiki/Maps)
-    - Custom objects as Map values
-    - Custom objects as Map keys
-    - Multimap
-  - [Sets](https://github.com/JoanaMota/LearnCPP/wiki/Sets)
+  - [Sets, Maps, Multisets and Multimaps](https://github.com/JoanaMota/LearnCPP/wiki/Sets-Maps)
   - [Stacks, Queues and Deques](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
-  - [STL complex data types](https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types)
   - [Tuples](https://github.com/JoanaMota/LearnCPP/wiki/Tuples)
+  - [STL complex data types](https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types)
 
 - Operator Overloading
 
