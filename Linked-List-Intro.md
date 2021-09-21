@@ -10,15 +10,15 @@ The nodes, unlike the elements in an `array`, do not have to be located next to 
 
 ## Accessing
 
-Time Complexity: Linear O(n) because you need to iterate within the linked list to access the desired element
+**Time Complexity:** Linear O(n) because you need to iterate within the linked list to access the desired element
 
 ## Search
 
-Time Complexity: Linear O(n) because you need to iterate through all the linked list elements.
+**Time Complexity:** Linear O(n) because you need to iterate through all the linked list elements.
 
 ## Insertion and Deletion
 
-Time Complexity:
+**Time Complexity:**
 
 - Beginning: Constant O(1);
 - Middle: The insertion operation itself is constant but since you need to get to the correct position its Linear Time O(n);

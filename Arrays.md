@@ -19,11 +19,11 @@ delete [] heapArray; // when you're done
 
 ## Writing to and Accessing
 
-Time Complexity: Constant O(1)
+**Time Complexity:** Constant O(1)
 
 ## Search
 
-Time Complexity:
+**Time Complexity:**
 
 - Constant O(1) if you know the index
 - Logarithmic O(log(n)) if you don't know the index and it's sorted (binary search)
@@ -31,7 +31,7 @@ Time Complexity:
 
 ## Insertion and Deletion
 
-Time Complexity: Linear O(n)
+**Time Complexity:** Linear O(n)
 
 ## Initialization
 

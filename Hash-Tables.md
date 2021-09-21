@@ -24,7 +24,7 @@ Dynamic
 
 ## Search, Insertion and Deletion
 
-Time Complexity: Constant O(1) average and amortized. Worst case is O(n)
+**Time Complexity:** Constant O(1) average and amortized. Worst case is O(n)
 
 ## Hash Tables in C++
 

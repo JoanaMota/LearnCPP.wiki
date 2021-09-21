@@ -12,7 +12,7 @@ In Sets which each element has to be **unique**, because the value of the elemen
 
 ## Insertion and Deletion
 
-Time Complexity: O(log n)
+**Time Complexity:** O(log n)
 
 ```cpp
 std::set<int> numbers;
@@ -27,7 +27,7 @@ for (std::set<int>::iterator it = numbers.begin(); it != numbers.end(); it++)
 
 ## Searching
 
-Time Complexity: O(log n)
+**Time Complexity:** O(log n)
 
 ```cpp
 std::set<int>::iterator indexFind = numbers.find(100);
@@ -51,10 +51,11 @@ if (numbers.count(40))
 # Maps `std::map`
 
 Maps stores the values in the pattern of key-value pair and are implemented as a **self-balancing red-black tree**.
+:warning: You can override the value but not the existing key.
 
 ## Insertion
 
-Time Complexity: O(log n)
+**Time Complexity:** O(log n)
 
 ```cpp
 std::map<std::string, int> ages;
@@ -81,7 +82,7 @@ ages.insert(std::make_pair("Elen", 100));
 
 ## Deletion
 
-Time Complexity: O(log n)
+**Time Complexity:** O(log n)
 
 ```cpp
 ages.erase("Sue"); // erase by key
@@ -96,7 +97,7 @@ ages.erase(it1, it2); // erase from it1 to it2 not including it2
 
 ## Searching
 
-Time Complexity: O(log n)
+**Time Complexity:** O(log n)
 
 `find()`, `count()`, `lower_bound(const g)` and `upper_bound(const g)`.
 
@@ -116,9 +117,9 @@ Time Complexity: O(log n)
 
 > The same as above but now we need also an operator overload for `<` (`operator<`) because the map orders the elements by keys so we need to define how the map should order by the Object key.
 
-:warning: You can override the value but not the existing key.
-
 # Multimap and Multiset
+
+`std::multimap` `std::multiset`
 
 Multimap is similar to map with an addition that multiple elements can have same keys, same goes for set.
 
@@ -134,7 +135,9 @@ Multimap is similar to map with an addition that multiple elements can have same
 
 [Map vs Multimap in C++ STL](https://iq.opengenus.org/map-vs-multimap-cpp-stl/)
 
-# Unordered Maps and Multimaps `std::unordered_map` `std::unordered_multimaps` and Unordered Sets nad Multisets `std::unordered_set` `std::unordered_multiset`
+# Unordered Maps and Multimaps and Unordered Sets nad Multisets
+
+`std::unordered_map` `std::unordered_multimaps` `std::unordered_set` `std::unordered_multiset`
 
 For all this containers the elements are not sorted when inserted. [Hash table](https://github.com/JoanaMota/LearnCPP/wiki/Hash-Tables) used to store elements.
 
