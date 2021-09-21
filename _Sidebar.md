@@ -8,7 +8,6 @@
     - 2D Vectors
   - [Lists][lists]
   - [Sets, Maps, Multisets and Multimaps][setsmaps]
-  - [Sets][sets]
   - [Stacks, Queues and Deques][stacksqueues]
   - [Tuples][tuples]
   - [STL complex data types][complexdata]
