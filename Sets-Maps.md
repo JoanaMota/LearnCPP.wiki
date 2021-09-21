@@ -136,8 +136,8 @@ Multimap is similar to map with an addition that multiple elements can have same
 
 # Unordered Maps and Multimaps `std::unordered_map` `std::unordered_multimaps` and Unordered Sets nad Multisets `std::unordered_set` `std::unordered_multiset`
 
-For all this containers the elements are not sorted when inserted. [Hash table]() used to store elements.
+For all this containers the elements are not sorted when inserted. [Hash table](https://github.com/JoanaMota/LearnCPP/wiki/Hash-Tables) used to store elements.
 
 The interface of `std::map` is a subset of the interface of `std::unordered_map`, same goes for sets.
 
-[Differences between hash table (`std::unordered_map`) and `std::map`](!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+[Differences between hash table (`std::unordered_map`) and `std::map`](https://github.com/JoanaMota/LearnCPP/wiki/Hash-Tables#differences-between-hash-table-stdunordered_map-and-stdmap)

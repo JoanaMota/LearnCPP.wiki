@@ -40,7 +40,7 @@ An Interface is implemented through an Abstract Class.
 
 ## Base class Parameterized Constructor in Derived class Constructor
 
-[Checkout code here]()
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/parameterized_constructor_base_class.cpp)
 
 ```cpp
 Derived(int j):Base(j)
@@ -104,7 +104,7 @@ Faculty Destructor
 Person Destructor
 ```
 
-[Checkout code here]()
+[Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Cpp11NewFeatures/diamond_problem.cpp)
 
 # Pure Virtual Destructors
 

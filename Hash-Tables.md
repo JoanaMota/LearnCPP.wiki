@@ -29,7 +29,7 @@ Time Complexity: Constant O(1) average and amortized. Worst case is O(n)
 ## Hash Tables in C++
 
 In C++ **Hash Tables** area also called an **Associative Arrays** or **Unordered Associative Containers**.
-**Associative Containers** are [Sets, Maps, Multisets and Multimaps](). Therefore to use an Hash Table in C++ you have the following containers provided by STL (Standard Template Library) :
+**Associative Containers** are [Sets, Maps, Multisets and Multimaps](https://github.com/JoanaMota/LearnCPP/wiki/Sets-Maps). Therefore to use an Hash Table in C++ you have the following containers provided by STL (Standard Template Library) :
 
 - `std::unordered_set`
 - `std::unordered_multiset`
