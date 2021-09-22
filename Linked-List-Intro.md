@@ -105,6 +105,10 @@ struct Node
 
 Only one pointer is required.
 
+## In C++
+
+The Standard Template Library (STL) provides an implementation for [Lists](https://github.com/JoanaMota/LearnCPP/wiki/Lists), in which SLL are `std::forward_list` and DLL are `std::list`.
+
 ### Applications:
 
 - processes on a computer
