@@ -6,7 +6,7 @@ A linked list is made up of a linear series of nodes.
 
 ## Memory
 
-The nodes, unlike the elements in an `array`, do not have to be located next to each other in memory in order to be accessed. Each node contains a pointer to it's neighbor node.
+Dynamic and not contiguous. The nodes, unlike the elements in an `array`, do not have to be located next to each other in memory in order to be accessed. Each node contains a pointer to it's neighbor node.
 
 ## Accessing
 
