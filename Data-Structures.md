@@ -19,14 +19,15 @@
 #### Dynamic
 
 - [Linked Lists](https://github.com/JoanaMota/LearnCPP/wiki/Linked-List-Intro)
-- [Stack](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
-- [Queue](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
-- [Deque](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
+- [Stack](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues#stack---lifo-last-in-first-out-stdstack)
+- [Queue](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues#queue---fifo-first-in-first-out-stdqueue)
+- [Deque](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues#deque-stddeque)
 - [Hash Tables](https://github.com/JoanaMota/LearnCPP/wiki/Hash-Tables)
 
 ### Non-Linear
 
-- Trees
+- [Trees](https://github.com/JoanaMota/LearnCPP/wiki/Trees)
+  - [Heaps](https://github.com/JoanaMota/LearnCPP/wiki/Heaps)
 - Graphs
 - Tries
 
@@ -40,3 +41,4 @@
 |     Queues     |                  `std::queue`                  |           Dynamic and contiguous           |      `front()` `back()` O(1)      |                                       `push()` `pop()` O(1)                                       |                                                                                     -                                                                                     |
 |     Deque      |                  `std::deque`                  |         Dynamic and not contiguous         |      `front()` `back()` O(1)      | `push_front()` `pop_front()` `push_back()` `pop_back()` -> O(1) <br /> `insert(itr, val)` -> O(n) |                                                                                   O(n)                                                                                    |
 |  Hash Tables   |              `std::unordered_map`              | Dynamic and does not need to be contiguous | O(1) <br /> average and amortized |                                 O(1) <br />average and amortized                                  |                                                                     O(1) <br />average and amortized                                                                      |
+|     Heaps      |                `std::make_heap`                |                                            |         top element O(1)          |                       O(log n) <br /> Deletion is only of the root element                        |                                                                                   O(n)                                                                                    |

@@ -7,7 +7,7 @@
     - 2D Vectors
   - [Lists](https://github.com/JoanaMota/LearnCPP/wiki/Lists)
   - [Sets, Maps, Multisets and Multimaps](https://github.com/JoanaMota/LearnCPP/wiki/Sets-Maps)
-  - [Stacks, Queues and Deques](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
+  - [Stacks, Queues, Deques and Priority Queues](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues)
   - [Tuples](https://github.com/JoanaMota/LearnCPP/wiki/Tuples)
   - [STL complex data types](https://github.com/JoanaMota/LearnCPP/wiki/Complex-Data-Types)
 

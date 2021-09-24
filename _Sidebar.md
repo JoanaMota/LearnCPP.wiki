@@ -8,7 +8,7 @@
     - 2D Vectors
   - [Lists][lists]
   - [Sets, Maps, Multisets and Multimaps][setsmaps]
-  - [Stacks, Queues and Deques][stacksqueues]
+  - [Stacks, Queues, Deques and Priority Queues][stacksqueues]
   - [Tuples][tuples]
   - [STL complex data types][complexdata]
 - Operator Overloading
