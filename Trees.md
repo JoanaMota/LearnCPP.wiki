@@ -16,12 +16,13 @@ Trees are **non-linear hierarchical** data structures. They are useful for repre
 
 ### Types of trees:
 
-- [General Tree]()
-- [Binary Tree]()
-- [Binary Search Tree (BST)]()
-- [AVL Tree]()
-- [B Tree]()
-- [Red-Black Tree]()
+- [General Tree](https://github.com/JoanaMota/LearnCPP/wiki/Trees#a-general-tree)
+- [Binary Tree](https://github.com/JoanaMota/LearnCPP/wiki/Trees#binary-tree)
+- [Binary Search Tree (BST)](https://github.com/JoanaMota/LearnCPP/wiki/Trees#binary-search-tree-bst)
+- [AVL Tree](https://github.com/JoanaMota/LearnCPP/wiki/Trees#avl-tree)
+- [B Tree](https://github.com/JoanaMota/LearnCPP/wiki/Trees#b-tree)
+- [B+ Tree](https://github.com/JoanaMota/LearnCPP/wiki/Trees#b-tree-1)
+- [Red-Black Tree](https://github.com/JoanaMota/LearnCPP/wiki/Trees#red-black-tree)
 - [Heap](https://github.com/JoanaMota/LearnCPP/wiki/Heaps)
 
 ## Ways to traverse a Tree:

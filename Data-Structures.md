@@ -27,8 +27,8 @@
 ### Non-Linear
 
 - [Trees](https://github.com/JoanaMota/LearnCPP/wiki/Trees)
-  - [Binary Tree]()
-  - [Binary Search Tree (BST)]()
+  - [Binary Tree](https://github.com/JoanaMota/LearnCPP/wiki/Trees#binary-tree)
+  - [Binary Search Tree (BST)](https://github.com/JoanaMota/LearnCPP/wiki/Trees#binary-search-tree-bst)
   - [Heaps](https://github.com/JoanaMota/LearnCPP/wiki/Heaps)
 - Graphs
 - Tries
