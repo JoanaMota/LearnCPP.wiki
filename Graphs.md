@@ -68,28 +68,32 @@ If we have a weighted graph, we store the cost with the vertex using pairs.
 
 ## Search
 
-### [Depth-first-search (DFS)](https://www.programiz.com/dsa/graph-dfs)
+We can traverse a Graph with the algorithms **Depth-first-search (DFS)** and **Breadth-first-search (BFS)**.
+
+Both algorithms mark each vertex as **Visited** or **Not Visited** to avoid cycles.
+
+1. Put any one of graph's vertices at the back of a queue/stack.
+2. Take the front/top item and add it to the visited list.
+3. Create a list of that vertex's adjacent nodes. Add the ones which aren't in the visited list to the back of the queue/stack.
+4. Repeat steps 2 and 3 until the queue/stack is empty.
 
 **Time complexity:** O(V + E)
 
 **Space complexity:** O(V)
 
-**Applications:**
+### [(DFS)](https://www.programiz.com/dsa/graph-dfs) vs [(BFS)](https://www.programiz.com/dsa/graph-bfs)
 
-- For finding the path
-- To test if the graph is bipartite
-- For finding the strongly connected components of a graph
-- For detecting cycles in a graph
-
-### [Breadth-first-search (BFS)](https://www.programiz.com/dsa/graph-bfs)
-
-**Time complexity:** O(V + E)
-
-**Space complexity:** O(V)
-
-**Applications:**
-
-- To build index by search index
-- Path finding algorithms
-- Cycle detection in an undirected graph
-- In minimum spanning tree
+|                                                                                 DFS                                                                                 |                                                                          BFS                                                                          |
+| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                                                                           Uses a [Stack]                                                                            |                                                                    Uses a [Queue]                                                                     |
+|                                                                        Edge-based algorithm                                                                         |                                                                Vertex-based algorithm                                                                 |
+|                                                                  Memory consumption **Efficient**                                                                   |                                                            Memory consumption Inefficient                                                             |
+|                                                       Doesn’t guarantee the shortest path to the destination                                                        |                                                    Finds the **shortest path** to the destination                                                     |
+|                                                                      Infinite loops can occur                                                                       |                                                                 **NO infinite loops**                                                                 |
+| Used for problem-solving, topological sorting which needs backtracking of the graph, identifying the cycles in a graph, and discovering the paths between two nodes | Used for finding the shortest path between two nodes, discovering all the connected components in the graph, analyzing if a graph is bipartite or not |
+|                                                                  ![](images/graph-dfs-step-0.png)                                                                   |                                                           ![](images/graph-bfs-step-0.png)                                                            |
+|                                                                  ![](images/graph-dfs-step-1.png)                                                                   |                                                           ![](images/graph-bfs-step-1.png)                                                            |
+|                                                                  ![](images/graph-dfs-step-2.png)                                                                   |                                                           ![](images/graph-bfs-step-2.png)                                                            |
+|                                                                  ![](images/graph-dfs-step-3.png)                                                                   |                                                           ![](images/graph-bfs-step-3.png)                                                            |
+|                                                                  ![](images/graph-dfs-step-4.png)                                                                   |                                                           ![](images/graph-bfs-step-4.png)                                                            |
+|                                                                  ![](images/graph-dfs-step-5.png)                                                                   |                                                           ![](images/graph-bfs-step-5.png)                                                            |
