@@ -35,6 +35,8 @@
 
 ---
 
+[![](images/data_structures.png)](https://www.bigocheatsheet.com/)
+
 | Data Structure |                      STL                       |                                                Memory                                                 |                                       Accessing                                        |                                        Insertion/Deletion                                         |                                                                                  Search                                                                                   |
 | :------------: | :--------------------------------------------: | :---------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 |     Arrays     |                  `std::aray`                   |                                      Static and contiguous O(n)                                       |                                          O(1)                                          |                                               O(n)                                                | - O(1) if you know the index <br /> - O(log(n)) if you don't know the index and it's sorted (binary search) <br /> - O(n) if you don't know the index and it's not sorted |
@@ -47,3 +49,9 @@
 |      BST       |                   `std::set`                   |                                        Non-linear hierarchical                                        |                                                                                        |                             Average: O(log n) <br /> Worst Case: O(n)                             |                                                                 Average: O(log n) <br /> Worst Case: O(n)                                                                 |
 |     Heaps      |                `std::make_heap`                |          Non-linear hierarchical(tree) <br /> Dynamic not contiguous(vector or linked list)           |                                    top element O(1)                                    |                       O(log n) <br /> Deletion is only of the root element                        |                                                                                   O(n)                                                                                    |
 |     Graphs     |                                                | Adjacency Matrix: Time build O(V^2) Space O(V^2)<br /> Adjacency List: Time build O(E) Space O(V + E) | Detect if 2 nodes have an edge <br />Adjacency Matrix: O(1) <br />Adjacency List: O(n) |                                                                                                   |                                                                  BFS and DFS: Time: O(V + E) Space: O(V)                                                                  |
+
+[More information on Data Structures Time and Space Complexity here](https://bigocheatsheet.io/?dark-mode=true)
+
+# [Sorting and Searching Algorithms](https://www.programiz.com/dsa/bubble-sort)
+
+[![](images/search_sort.png)](https://www.bigocheatsheet.com/)

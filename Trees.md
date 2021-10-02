@@ -37,7 +37,7 @@ Linear data structures like arrays, stacks, queues, and linked list have only on
 # D   E F   G
 ```
 
-**Breadth-first-search (BFS):**
+**Breadth-first-search (BFS) or Level order traversal:**
 
 - Goes level by level (A BC DEFG)
 - Uses [Queues](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues#queue---fifo-first-in-first-out-stdqueue)

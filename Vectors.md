@@ -20,6 +20,8 @@ The storage is growing geometrically to ensure the requirement of the amortized 
 
 # 2D Vectors `std::vector<std::vector<type>>`
 
+:warning: A vector of vectors does not layout contiguously in memory, even if all vectors are resized.
+
 [Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/3_2D_Vectors.cpp)
 
 [2D Vector In C++ With User Defined Size](https://www.geeksforgeeks.org/2d-vector-in-cpp-with-user-defined-size/)
