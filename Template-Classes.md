@@ -1,4 +1,5 @@
 # Template Classes
+
 [Checkout the code](https://github.com/JoanaMota/LearnCPP/blob/main/Templates/2_template_classes.cpp)
 
 Simple Example:
@@ -23,11 +24,49 @@ public:
     }
 };
 ```
+
 ```cpp
 CTest<std::string, int> test1("Hello World");
 ```
 
+You can also add the definitions of the methods in a different file (`.inl`) like this:
+
+> test.hpp
+
+```cpp
+#ifndef TEST_HPP_INCLUDED
+#define TEST_HPP_INCLUDED
+#include <iostream>
+
+template<typename TType>
+class MyClass
+{
+public:
+
+    MyClass(){}
+    void print(TType a);
+    ~MyClass(){}
+};
+#include "test.inl"
+#endif // TEST_HPP_INCLUDED
+```
+
+> test.inl
+
+```cpp
+#include "test.h"
+
+template<typename TType>
+void MyClass<TType>::print(TType a)
+{
+    std::cout << "MyClass: " << a <<std::endl;
+}
+```
+
+:warning: Don't forget to include the `.inl` file at the end of the header file with the class definition.
+
 # Exercise Expected Output
+
 ```
 Hello World
 ---Calculator int 1---
