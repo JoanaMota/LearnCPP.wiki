@@ -21,3 +21,20 @@
 
 - [Delete Node Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_node.cpp)
 - [Delete Nth Node from the end Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_nth_node.cpp)
+
+## Tree
+
+- [Height](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/height.cpp)
+- [Is Valid](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_valid.cpp)
+- [Is Same](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_same.cpp)
+- [Is Symmetric](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_symmetric.cpp)
+- [Sorted Array to BST](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/high_balanced.cpp)
+- [Kth smallest element](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/kth_smallest_element.cpp)
+- [Level order traversal](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/level_order_traversal.cpp)
+- [Level order traversal ZigZag](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/level_order_traversal_zigzag.cpp)
+- [Lowest common ancestor](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/lowest_common_ancestor.cpp)
+- [Serialize and Deserialize BT](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/serialize_deserialize_bt.cpp)
+
+## Other
+
+- [Nr of islands](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/number_of_islands.cpp)
