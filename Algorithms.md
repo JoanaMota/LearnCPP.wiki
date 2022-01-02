@@ -1,21 +1,36 @@
 # Algorithms
 
+[Recursion](https://github.com/JoanaMota/LearnCPP/wiki/Recursion)
+
 ## Arrays and Vectors
 
 - [Reverse `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#reverse-vector)
 - [Contain Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#contain-duplicates-vector)
 - [Remove Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#remove-duplicates-vector)
-- [Recursion](https://github.com/JoanaMota/LearnCPP/wiki/Recursion)
 - [Move Zeros](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/move_zeros.cpp) : move all zeros to the end of the `vector`.
 - [Rotate a 2D matrix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/rotate_2d_vector.cpp)
+- [Intersection Vectors](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/intersection_vectors.cpp)
+- [Find the only single number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/single_number.cpp)
+- [Plus one on vector of ints](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/plus_one.cpp)
+- [Valid Sudoku](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/valid_sudoku.cpp)
+- [Maximum necessary swaps without being able to swap the same value twice](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/new_year_chaos.cpp)
+- [Increasing Triplet Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : find if exists a triple of indices `(i, j, k)` such that `i < j < k` and `nums[i] < nums[j] < nums[k]`
 
 ## Strings and Chars
 
-- [Reverse String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_string.cpp) : more like a `vector` os chars but ok.
+- [Reverse String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_string.cpp) : more like a `vector` of chars but ok.
 - [First Unique](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/first_unique.cpp)
 - [Valid Palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_palindrome.cpp)
 - [Valid Anagram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_anagram.cpp)
 - [Count and Say](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/count_and_say.cpp) : Count the numbers and say it like "1133444" -> "212334" 2 ones 2 threes and 3 fours
+- [Common prefix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/common_prefix.cpp)
+- [Longest Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/longest_substring.cpp)
+
+## Dictionaries and Hashmaps
+
+- [Common Substring](https://github.com/JoanaMota/LearnCPP/Algorithms/DicHashMaps/common_substring.cpp)
+- [Ransom Note](https://github.com/JoanaMota/LearnCPP/Algorithms/DicHashMaps/ransom_note.cpp)
+- [Anagrams within string](https://github.com/JoanaMota/LearnCPP/Algorithms/DicHashMaps/sherlock_anagrams.cpp)
 
 ## Linked Lists
 
@@ -34,6 +49,20 @@
 - [Level order traversal ZigZag](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/level_order_traversal_zigzag.cpp)
 - [Lowest common ancestor](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/lowest_common_ancestor.cpp)
 - [Serialize and Deserialize BT](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/serialize_deserialize_bt.cpp)
+
+## Stacks and Queues
+- [Largest rectangle in histogram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StacksQueues/largest_rectangle.cpp)
+
+## Sort and Search
+- [Bubble Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp)
+- [Merge Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort.cpp)
+- [Merge Sort 2 Vector](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sorted_vectors.cpp)
+- [Find Peak](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_peak.cpp)
+- [Sort colors in-place](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/sort_colors.cpp)
+- [K frequent elements](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/k_frequent_elements.cpp)
+- [K largest element](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/k_largest_element.cpp)
+- [2 kids buy Ice Cream (Hash Table)](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/ice_cream_parlor.cpp) : Given the value of and the of each flavor for trips to the Ice Cream Parlor, help Sunny and Johnny choose two distinct flavors such that they spend their entire pool of money during each visit.
+- [Maximum number of toys to buy](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/max_nr_toys.cpp)
 
 ## Other
 
