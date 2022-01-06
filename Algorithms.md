@@ -25,6 +25,9 @@
 - [Count and Say](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/count_and_say.cpp) : Count the numbers and say it like "1133444" -> "212334" 2 ones 2 threes and 3 fours
 - [Common prefix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/common_prefix.cpp)
 - [Longest Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/longest_substring.cpp)
+- [Making Anagrams](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/making_anagrams.cpp)
+- [Alternating Character](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/alternating_char.cpp) : nr of necessary deletions to have ABABAB
+- [Valid String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_string.cpp) : a string is valid if all characters of the string appear the same number of times. Only 1 character can be used to achieve this also.
 
 ## Dictionaries and Hashmaps
 
@@ -63,6 +66,7 @@
 - [K largest element](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/k_largest_element.cpp)
 - [2 kids buy Ice Cream (Hash Table)](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/ice_cream_parlor.cpp) : Given the value of and the of each flavor for trips to the Ice Cream Parlor, help Sunny and Johnny choose two distinct flavors such that they spend their entire pool of money during each visit.
 - [Maximum number of toys to buy](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/max_nr_toys.cpp)
+- [Find Pairs](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/pairs.cpp) : determine the number of pairs of array elements that have a difference equal to the target value.
 
 ## Other
 
