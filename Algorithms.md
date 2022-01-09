@@ -37,8 +37,19 @@
 
 ## Linked Lists
 
+- [Insert Node Singly LL at position](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/insert_at_position.cpp)
+- [Insert Node Sorted Doubly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/insert_sorted_dll.cpp)
 - [Delete Node Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_node.cpp)
 - [Delete Nth Node from the end Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_nth_node.cpp)
+- [Reverse Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/reverse_sll.cpp)
+- [Reverse Doubly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/reverse_dll.cpp)
+- [Merge 2 sorted Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/merge_sorted_lists.cpp)
+- [Check if Singly LL is palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/valid_palindrome.cpp)
+- [Check if Singly LL has a cycle](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/has_cycle.cpp)
+- [:warning: Add the numbers of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/add_two_numbers.cpp): 342 + 465 = 807 which in SLL would be 2->4->3 + 4->6->5 = 7->0->8
+- [Intersection of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/intersection.cpp)
+- [:warning: Odd Even Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/odd_even.cpp) : group all the nodes with odd indices together followed by the nodes with even indices. The first node is considered odd, and the second node is even, and so on.
+
 
 ## Tree
 
