@@ -79,6 +79,14 @@
 - [Maximum number of toys to buy](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/max_nr_toys.cpp)
 - [Find Pairs](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/pairs.cpp) : determine the number of pairs of array elements that have a difference equal to the target value.
 
+## [Dynamic Programming](https://github.com/JoanaMota/LearnCPP/wiki/Dynamic-Programming)
+- [Fibonacci](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/fibonacci.cpp)
+- [Climb Stairs](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/climb_stairs.cpp)
+- [Unique Paths](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/unique_paths.cpp) : All possible ways to reach the right bottom corner of a matrix
+- [Coin Change](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/coin_change.cpp) : Minimum number of coins to reach a desired amount of money
+- [Max Subset Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/max_subset_sum.cpp)
+
+
 ## Other
 
 - [Nr of islands](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/number_of_islands.cpp)
