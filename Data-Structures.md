@@ -52,6 +52,3 @@
 
 [More information on Data Structures Time and Space Complexity here](https://bigocheatsheet.io/?dark-mode=true)
 
-# [Sorting and Searching Algorithms](https://www.programiz.com/dsa/bubble-sort)
-
-[![](images/search_sort.png)](https://www.bigocheatsheet.com/)

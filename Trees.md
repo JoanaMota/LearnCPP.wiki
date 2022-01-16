@@ -43,29 +43,43 @@ Linear data structures like arrays, stacks, queues, and linked list have only on
 - Uses [Queues](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues#queue---fifo-first-in-first-out-stdqueue)
 - Slower than DFS
 - Time Complexity: O(Vertices + Edges)
+```cpp
+std::queue<TreeNode *> q;
+q.push(root);
+while (!q.empty())
+{
+    TreeNode *temp = q.front();
+    std::cout << temp->val << " ";
+    q.pop();
+    if (temp->left != NULL)
+        q.push(temp->left);
+    if (temp->right != NULL)
+        q.push(temp->right);
+}
+```
 
 **Depth-first-search (DFS):**
 
-- Uses [Stacks](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues#stack---lifo-last-in-first-out-stdstack)
+- Uses [Stacks](https://github.com/JoanaMota/LearnCPP/wiki/Stacks-Queues#stack---lifo-last-in-first-out-stdstack) when not recursive
 - Time Complexity: O(Vertices + Edges)
 - Types:
   - pre-order : **value**->left->right (ABDECFG)
-    ```
-    print(root->data)
+    ```cpp
+    std::cout << root->val << " ";
     preorder(root->left)
     preorder(root->right)
     ```
   - in-order : left->**value**->right (DBEAFCG)
-    ```
+    ```cpp
     inorder(root->left)
-    print(root->data)
+    std::cout << root->val << " ";
     inorder(root->right)
     ```
   - post-order : left->right->**value** (DEBFGCA)
-    ```
+    ```cpp
     postorder(root->left)
     postorder(root->right)
-    print(root->data)
+    std::cout << root->val << " ";
     ```
 
 <img src="images/tree_traversal.png" alt="drawing" width="300"/>
@@ -153,8 +167,8 @@ When **Searching** if the value is below the root, we can say for sure that the 
   1. Get the inorder successor of that node(in this example is 4).
   2. Replace the node with the inorder successor.
   3. Remove the inorder successor from its original position.
-     | 1 | 2 | 3 |
-     | :-------------------: | :------------------: | :------------------:
+     |              1               |              2               |              3               |
+     | :--------------------------: | :--------------------------: | :--------------------------: |
      | ![](images/bst-delete-1.png) | ![](images/bst-delete-2.png) | ![](images/bst-delete-3.png) |
 
 [Checkout code here](https://github.com/JoanaMota/LearnCPP/blob/main/Trees/binary_search_tree.cpp)

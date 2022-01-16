@@ -97,13 +97,13 @@ std::transform(data.begin(), mid,
 ```cpp
 bool containsDuplicates(std::vector<int> &nums)
 {
-    std::unordered_map<int, int> equals;
+    std::unordered_set<int> equals;
     for (int i = 0; i < nums.size(); ++i)
     {
-        if (equals[nums[i]] != 0)
+        if (equals.count(nums[i]))
             return true;
 
-        equals[nums[i]] = 1;
+        equals.insert(nums[i]);
     }
     return false;
 }

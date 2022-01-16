@@ -5,8 +5,9 @@
 ## Arrays and Vectors
 
 - [Reverse `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#reverse-vector)
-- [Contain Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#contain-duplicates-vector)
+- :star: [Contain Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#contain-duplicates-vector)
 - [Remove Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#remove-duplicates-vector)
+- :star: [Two Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/two_sum.cpp)
 - [Move Zeros](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/move_zeros.cpp) : move all zeros to the end of the `vector`.
 - [Rotate a 2D matrix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/rotate_2d_vector.cpp)
 - [Intersection Vectors](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/intersection_vectors.cpp)
@@ -15,6 +16,7 @@
 - [Valid Sudoku](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/valid_sudoku.cpp)
 - [Maximum necessary swaps without being able to swap the same value twice](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/new_year_chaos.cpp)
 - [Increasing Triplet Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : find if exists a triple of indices `(i, j, k)` such that `i < j < k` and `nums[i] < nums[j] < nums[k]`
+- :star: [Container with most water](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : calculate the max area of a histogram
 
 ## Strings and Chars
 
@@ -41,11 +43,11 @@
 - [Insert Node Sorted Doubly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/insert_sorted_dll.cpp)
 - [Delete Node Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_node.cpp)
 - [Delete Nth Node from the end Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_nth_node.cpp)
-- [Reverse Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/reverse_sll.cpp)
-- [Reverse Doubly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/reverse_dll.cpp)
+- :star: [Reverse Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/reverse_sll.cpp)
+- :star: [Reverse Doubly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/reverse_dll.cpp)
 - [Merge 2 sorted Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/merge_sorted_lists.cpp)
 - [Check if Singly LL is palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/valid_palindrome.cpp)
-- [Check if Singly LL has a cycle](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/has_cycle.cpp)
+- :star: [Check if Singly LL has a cycle](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/has_cycle.cpp)
 - [:warning: Add the numbers of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/add_two_numbers.cpp): 342 + 465 = 807 which in SLL would be 2->4->3 + 4->6->5 = 7->0->8
 - [Intersection of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/intersection.cpp)
 - [:warning: Odd Even Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/odd_even.cpp) : group all the nodes with odd indices together followed by the nodes with even indices. The first node is considered odd, and the second node is even, and so on.
@@ -54,7 +56,7 @@
 ## Tree
 
 - [Height](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/height.cpp)
-- [Is Valid](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_valid.cpp)
+- :star: [Is Valid](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_valid.cpp)
 - [Is Same](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_same.cpp)
 - [Is Symmetric](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_symmetric.cpp)
 - [Sorted Array to BST](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/high_balanced.cpp)
@@ -67,7 +69,11 @@
 ## Stacks and Queues
 - [Largest rectangle in histogram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StacksQueues/largest_rectangle.cpp)
 
-## [Sort and Search](https://www.programiz.com/dsa/bubble-sort)
+## [Sorting and Searching](https://www.programiz.com/dsa/bubble-sort)
+
+[![](images/search_sort.png)](https://www.bigocheatsheet.com/)
+
+- :star: [Find Min](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp) : find the minimum value (Linear and Binary search)
 - [Bubble Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp)
 - [Merge Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort.cpp)
 - [Merge Sort 2 Vector](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sorted_vectors.cpp)
@@ -87,6 +93,7 @@
 
 ## [Dynamic Programming](https://github.com/JoanaMota/LearnCPP/wiki/Dynamic-Programming)
 - [Fibonacci](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/fibonacci.cpp)
+- :star: [Best time to buy and sell](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/best_time_buy_sell.cpp)
 - [Climb Stairs](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/climb_stairs.cpp)
 - [Unique Paths](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/unique_paths.cpp) : All possible ways to reach the right bottom corner of a matrix
 - [Coin Change](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/coin_change.cpp) : Minimum number of coins to reach a desired amount of money
