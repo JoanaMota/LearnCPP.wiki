@@ -97,3 +97,6 @@ Both algorithms mark each vertex as **Visited** or **Not Visited** to avoid cycl
 |                                                                  ![](images/graph-dfs-step-3.png)                                                                   |                                                           ![](images/graph-bfs-step-3.png)                                                            |
 |                                                                  ![](images/graph-dfs-step-4.png)                                                                   |                                                           ![](images/graph-bfs-step-4.png)                                                            |
 |                                                                  ![](images/graph-dfs-step-5.png)                                                                   |                                                           ![](images/graph-bfs-step-5.png)                                                            |
+
+
+[Most common algorithms with Graphs](https://www.techiedelight.com/graphs-interview-questions/)

@@ -1,4 +1,4 @@
-# Algorithms
+# [Algorithms](https://the-algorithms.com/)
 
 [Recursion](https://github.com/JoanaMota/LearnCPP/wiki/Recursion)
 
@@ -67,7 +67,7 @@
 ## Stacks and Queues
 - [Largest rectangle in histogram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StacksQueues/largest_rectangle.cpp)
 
-## Sort and Search
+## [Sort and Search](https://www.programiz.com/dsa/bubble-sort)
 - [Bubble Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp)
 - [Merge Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort.cpp)
 - [Merge Sort 2 Vector](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sorted_vectors.cpp)
@@ -78,6 +78,12 @@
 - [2 kids buy Ice Cream (Hash Table)](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/ice_cream_parlor.cpp) : Given the value of and the of each flavor for trips to the Ice Cream Parlor, help Sunny and Johnny choose two distinct flavors such that they spend their entire pool of money during each visit.
 - [Maximum number of toys to buy](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/max_nr_toys.cpp)
 - [Find Pairs](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/pairs.cpp) : determine the number of pairs of array elements that have a difference equal to the target value.
+- [Triple Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/triple_sum.cpp)
+- [Minimum Time Required](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/minimum_time_required.cpp) : Nr of days required to produce X items from Y nr of machines which take W amount of time to produce 1 item.
+- [Comparator](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/comparator.cpp) : Compare 2 players first sorted descending by score, then ascending by name.
+
+## [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
+- [Find center of star](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/find_center_of_start.cpp)
 
 ## [Dynamic Programming](https://github.com/JoanaMota/LearnCPP/wiki/Dynamic-Programming)
 - [Fibonacci](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/fibonacci.cpp)
