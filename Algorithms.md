@@ -87,6 +87,7 @@
 - [Triple Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/triple_sum.cpp)
 - [Minimum Time Required](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/minimum_time_required.cpp) : Nr of days required to produce X items from Y nr of machines which take W amount of time to produce 1 item.
 - [Comparator](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/comparator.cpp) : Compare 2 players first sorted descending by score, then ascending by name.
+- [Get missing number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/missing_number.cpp)
 
 ## [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
 - [Find center of star](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/find_center_of_start.cpp)
@@ -102,4 +103,5 @@
 
 ## Other
 
-- [Nr of islands](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/number_of_islands.cpp)
+- :star: [Nr of islands](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/number_of_islands.cpp)
+- :star: [Compute total area of overlapping rectangles](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/total_area_overlapping_rectangles.cpp)
