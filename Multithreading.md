@@ -13,6 +13,7 @@ A **thread** is an independent unit of execution created within the context of a
 - **lLivelock** happens when two threads keep taking actions in response to the other thread instead of making any progress. The best analogy is to think of two persons trying to cross each other in a hallway. To avoid this if a thread can’t acquire a lock, it should release previously acquired locks to try again later.
 
 **Concurrency** is the ability of your program to deal (not doing) with many things at once and is achieved through multithreading.
+
 ![](images/concurrency.jpg)
 
 **Locks** are a synchronization technique used to limit access to a resource in an environment where there are many threads of execution. A good example of a lock is a **mutex**.

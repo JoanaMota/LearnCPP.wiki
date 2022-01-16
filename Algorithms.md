@@ -16,7 +16,7 @@
 - [Valid Sudoku](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/valid_sudoku.cpp)
 - [Maximum necessary swaps without being able to swap the same value twice](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/new_year_chaos.cpp)
 - [Increasing Triplet Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : find if exists a triple of indices `(i, j, k)` such that `i < j < k` and `nums[i] < nums[j] < nums[k]`
-- :star: [Container with most water](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : calculate the max area of a histogram
+- :star: [Container with most water](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/container_most_water.cpp) : calculate the max area of a histogram
 
 ## Strings and Chars
 
@@ -73,7 +73,7 @@
 
 [![](images/search_sort.png)](https://www.bigocheatsheet.com/)
 
-- :star: [Find Min](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp) : find the minimum value (Linear and Binary search)
+- :star: [Find Min](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_min.cpp) : find the minimum value (Linear and Binary search)
 - [Bubble Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp)
 - [Merge Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort.cpp)
 - [Merge Sort 2 Vector](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sorted_vectors.cpp)
