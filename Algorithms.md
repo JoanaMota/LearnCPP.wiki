@@ -17,6 +17,8 @@
 - [Maximum necessary swaps without being able to swap the same value twice](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/new_year_chaos.cpp)
 - [Increasing Triplet Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : find if exists a triple of indices `(i, j, k)` such that `i < j < k` and `nums[i] < nums[j] < nums[k]`
 - :star: [Container with most water](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/container_most_water.cpp) : calculate the max area of a histogram
+- :star: [Non-overlapping intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/non_overlaping_intervals.cpp)
+
 
 ## Strings and Chars
 
@@ -59,6 +61,8 @@
 - :star: [Is Valid](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_valid.cpp)
 - [Is Same](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_same.cpp)
 - [Is Symmetric](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_symmetric.cpp)
+- :star: [Is Subtree](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_subtree.cpp)
+- :star: [Flip Binary Tree](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/invert_binary_tree.cpp)
 - [Sorted Array to BST](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/high_balanced.cpp)
 - [Kth smallest element](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/kth_smallest_element.cpp)
 - [Level order traversal](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/level_order_traversal.cpp)

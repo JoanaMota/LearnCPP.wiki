@@ -30,7 +30,7 @@
   - [Binary Tree](https://github.com/JoanaMota/LearnCPP/wiki/Trees#binary-tree)
   - [Binary Search Tree (BST)](https://github.com/JoanaMota/LearnCPP/wiki/Trees#binary-search-tree-bst)
   - [Heaps](https://github.com/JoanaMota/LearnCPP/wiki/Heaps)
-  - Tries
+  - [Tries](https://github.com/JoanaMota/LearnCPP/wiki/Tries)
 - [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
 
 ---
