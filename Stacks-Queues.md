@@ -73,6 +73,15 @@ std::deque<int>::iterator it = dq.begin();
 it = dq.insert(it, 105);
 ```
 
+To find the correct iterator to insert in a sorted deque for instance you can use 
+`lower_bound` or `upper_bound`:
+```cpp
+// nums = 1 2 5 8 
+auto it = std::upper_bound(nums.begin(), nums.end(), 4);
+nums.insert(it, 4);
+// nums = 1 2 4 5 8 
+```
+
 :warning: It's also similar to vector since elements can be accessed through iterators.
 
 ```cpp

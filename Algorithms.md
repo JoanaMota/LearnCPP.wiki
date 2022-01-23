@@ -9,6 +9,7 @@
 - [Remove Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#remove-duplicates-vector)
 - :star: [Two Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/two_sum.cpp)
 - [Move Zeros](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/move_zeros.cpp) : move all zeros to the end of the `vector`.
+- :star: [Maximum sub-array sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/max_subarray.cpp)
 - [Rotate a 2D matrix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/rotate_2d_vector.cpp)
 - [Intersection Vectors](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/intersection_vectors.cpp)
 - [Find the only single number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/single_number.cpp)
@@ -18,6 +19,7 @@
 - [Increasing Triplet Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : find if exists a triple of indices `(i, j, k)` such that `i < j < k` and `nums[i] < nums[j] < nums[k]`
 - :star: [Container with most water](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/container_most_water.cpp) : calculate the max area of a histogram
 - :star: [Non-overlapping intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/non_overlaping_intervals.cpp)
+- :star: [Product of array except on self ](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/product_except_self.cpp) :[1,2,3,4] -> [24,12,8,6] and [-1,1,0,-3,3] -> [0,0,9,0,0] and [1,2,0,0] -> [0,0,0,0]
 
 
 ## Strings and Chars
@@ -25,13 +27,14 @@
 - [Reverse String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_string.cpp) : more like a `vector` of chars but ok.
 - [First Unique](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/first_unique.cpp)
 - [Valid Palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_palindrome.cpp)
-- [Valid Anagram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_anagram.cpp)
-- [Count and Say](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/count_and_say.cpp) : Count the numbers and say it like "1133444" -> "212334" 2 ones 2 threes and 3 fours
+- :star: [Valid Anagram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_anagram.cpp)
+- :start: [Count and Say](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/count_and_say.cpp) : Count the numbers and say it like "1133444" -> "212334" 2 ones 2 threes and 3 fours
 - [Common prefix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/common_prefix.cpp)
-- [Longest Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/longest_substring.cpp)
+- :star: [Longest Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/longest_substring.cpp)
 - [Making Anagrams](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/making_anagrams.cpp)
 - [Alternating Character](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/alternating_char.cpp) : nr of necessary deletions to have ABABAB
 - [Valid String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_string.cpp) : a string is valid if all characters of the string appear the same number of times. Only 1 character can be used to achieve this also.
+- :star: [Valid Parentheses](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_parentheses.cpp)
 
 ## Dictionaries and Hashmaps
 
@@ -44,7 +47,7 @@
 - [Insert Node Singly LL at position](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/insert_at_position.cpp)
 - [Insert Node Sorted Doubly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/insert_sorted_dll.cpp)
 - [Delete Node Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_node.cpp)
-- [Delete Nth Node from the end Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_nth_node.cpp)
+- :star: [Delete Nth Node from the end Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/delete_nth_node.cpp)
 - :star: [Reverse Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/reverse_sll.cpp)
 - :star: [Reverse Doubly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/reverse_dll.cpp)
 - [Merge 2 sorted Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/merge_sorted_lists.cpp)
@@ -64,11 +67,13 @@
 - :star: [Is Subtree](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_subtree.cpp)
 - :star: [Flip Binary Tree](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/invert_binary_tree.cpp)
 - [Sorted Array to BST](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/high_balanced.cpp)
-- [Kth smallest element](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/kth_smallest_element.cpp)
+- :star: [Kth smallest element of a BST](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/kth_smallest_element.cpp) : Remember that doing an In-order Traversal in a BST outputs the values in ascending order :wink:.
 - [Level order traversal](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/level_order_traversal.cpp)
 - [Level order traversal ZigZag](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/level_order_traversal_zigzag.cpp)
-- [Lowest common ancestor](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/lowest_common_ancestor.cpp)
-- [Serialize and Deserialize BT](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/serialize_deserialize_bt.cpp)
+- :star: [Lowest common ancestor](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/lowest_common_ancestor.cpp)
+- :star: [Serialize and Deserialize BT](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/serialize_deserialize_bt.cpp)
+- :star: [Add and Search word (Trie)](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/add_and_search_tree.cpp)
+
 
 ## Stacks and Queues
 - [Largest rectangle in histogram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StacksQueues/largest_rectangle.cpp)
@@ -77,13 +82,13 @@
 
 [![](images/search_sort.png)](https://www.bigocheatsheet.com/)
 
-- :star: [Find Min](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_min.cpp) : find the minimum value (Linear and Binary search)
+- :star: [Find Min in Rotated Sorted Array](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_min.cpp) : find the minimum value (Linear and Binary search)
 - [Bubble Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp)
 - [Merge Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort.cpp)
 - [Merge Sort 2 Vector](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sorted_vectors.cpp)
 - [Find Peak](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_peak.cpp)
 - [Sort colors in-place](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/sort_colors.cpp)
-- [K frequent elements](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/k_frequent_elements.cpp)
+- :star: [K frequent elements](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/k_frequent_elements.cpp)
 - [K largest element](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/k_largest_element.cpp)
 - [2 kids buy Ice Cream (Hash Table)](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/ice_cream_parlor.cpp) : Given the value of and the of each flavor for trips to the Ice Cream Parlor, help Sunny and Johnny choose two distinct flavors such that they spend their entire pool of money during each visit.
 - [Maximum number of toys to buy](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/max_nr_toys.cpp)
@@ -95,14 +100,19 @@
 
 ## [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
 - [Find center of star](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/find_center_of_start.cpp)
+- :star: [Clone Graph](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/clone_graph.cpp)
+- :star: [Course Schedule](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/course_schedule.cpp) : [Topological Sort](https://www.youtube.com/watch?v=eL-KzMXSXXI). A graph which contains a cycle cannot have a valid ordering. The Tarjan's strongly connected component algorithm can be used to find these cycles.
 
 ## [Dynamic Programming](https://github.com/JoanaMota/LearnCPP/wiki/Dynamic-Programming)
-- [Fibonacci](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/fibonacci.cpp)
+- :star: [Fibonacci](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/fibonacci.cpp)
 - :star: [Best time to buy and sell](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/best_time_buy_sell.cpp)
-- [Climb Stairs](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/climb_stairs.cpp)
+- :star: [Climb Stairs](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/climb_stairs.cpp)
 - [Unique Paths](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/unique_paths.cpp) : All possible ways to reach the right bottom corner of a matrix
-- [Coin Change](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/coin_change.cpp) : Minimum number of coins to reach a desired amount of money
+- :star: [Coin Change](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/coin_change.cpp) : Minimum number of coins to reach a desired amount of money
 - [Max Subset Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/max_subset_sum.cpp)
+- :star: [Longest Increasing Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/longest_increasing_subsequence.cpp)
+- :star: [Combination Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/combination_sum.cpp)
+- :star: [House Robber](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/house_rober.cpp)
 
 
 ## Other
