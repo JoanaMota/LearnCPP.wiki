@@ -82,10 +82,48 @@
 
 [![](images/search_sort.png)](https://www.bigocheatsheet.com/)
 
+- [Bubble Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp) : Compares two adjacent elements and swaps them until they are in the intended order.
+```cpp
+for (int step = 0; step < (a.size() - 1); ++step)
+{
+    bool swapped{false};
+    for (int i = 0; i < (a.size() - step - 1); ++i)
+    {
+        if (a[i] > a[i + 1])
+        {
+            std::swap(a[i], a[i + 1]);
+            swapped = true;
+        }
+    }
+    if (!swapped)
+        break;
+}
+```
+- [Selection Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort.cpp) : Finds the index of the smallest element and places that element at the beginning (or at the end if it is in descending order).
+```cpp
+for (int step = 0; step < (a.size()-1); ++step)
+{
+    int minIdx{step};
+    for (int i = minIdx + 1; i < a.size(); ++i)
+    {
+        if (a[minIdx] > a[i])
+        {
+            minIdx = i;
+        }
+    }
+    if (minIdx != step)
+    {
+        std::swap(a[minIdx], a[step]);
+    }
+}
+```
+- [Merge Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort.cpp) : First we repeatedly divide the array into two and then the merge function comes into play and combines the sorted arrays into larger arrays until the whole array is merged.
+- [Quick Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/quick_sort.cpp) :
+  1. An array is divided into subarrays by selecting a pivot element. Left will be elements less than the pivot and greater on the right.
+  2. The left and right subarrays are also divided using the same approach, until each subarray contains a single element.
+  3. Finally, elements are combined to form a sorted array. 
+- [Merge Sort 2 Vectors](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sorted_vectors.cpp)
 - :star: [Find Min in Rotated Sorted Array](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_min.cpp) : find the minimum value (Linear and Binary search)
-- [Bubble Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/bubble_sort.cpp)
-- [Merge Sort](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort.cpp)
-- [Merge Sort 2 Vector](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sorted_vectors.cpp)
 - [Find Peak](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_peak.cpp)
 - [Sort colors in-place](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/sort_colors.cpp)
 - :star: [K frequent elements](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/k_frequent_elements.cpp)
