@@ -8,6 +8,8 @@
 - :star: [Contain Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#contain-duplicates-vector)
 - [Remove Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#remove-duplicates-vector)
 - :star: [Two Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/two_sum.cpp)
+- :star: [Two Sum II with sorted array](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/two_sum_II.cpp)
+- :star: [Three Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/3_sum.cpp)
 - [Move Zeros](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/move_zeros.cpp) : move all zeros to the end of the `vector`.
 - :star: [Maximum sub-array sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/max_subarray.cpp)
 - [Rotate a 2D matrix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/rotate_2d_vector.cpp)
