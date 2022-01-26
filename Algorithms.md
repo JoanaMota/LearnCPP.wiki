@@ -31,7 +31,7 @@
 - [First Unique](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/first_unique.cpp)
 - :star: [Valid Palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_palindrome.cpp)
 - :star: [Valid Anagram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_anagram.cpp)
-- :start: [Count and Say](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/count_and_say.cpp) : Count the numbers and say it like "1133444" -> "212334" 2 ones 2 threes and 3 fours
+- :star: [Count and Say](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/count_and_say.cpp) : Count the numbers and say it like "1133444" -> "212334" 2 ones 2 threes and 3 fours
 - [Common prefix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/common_prefix.cpp)
 - :star: [Longest Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/longest_substring.cpp)
 - [Making Anagrams](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/making_anagrams.cpp)
