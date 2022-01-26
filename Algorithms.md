@@ -27,8 +27,9 @@
 ## Strings and Chars
 
 - [Reverse String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_string.cpp) : more like a `vector` of chars but ok.
+- [Reverse Integer](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_integer.cpp)
 - [First Unique](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/first_unique.cpp)
-- [Valid Palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_palindrome.cpp)
+- :star: [Valid Palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_palindrome.cpp)
 - :star: [Valid Anagram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_anagram.cpp)
 - :start: [Count and Say](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/count_and_say.cpp) : Count the numbers and say it like "1133444" -> "212334" 2 ones 2 threes and 3 fours
 - [Common prefix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/common_prefix.cpp)
@@ -37,6 +38,7 @@
 - [Alternating Character](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/alternating_char.cpp) : nr of necessary deletions to have ABABAB
 - [Valid String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_string.cpp) : a string is valid if all characters of the string appear the same number of times. Only 1 character can be used to achieve this also.
 - :star: [Valid Parentheses](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_parentheses.cpp)
+- :star: [Palindromic Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/palindromic_substring.cpp)
 
 ## Dictionaries and Hashmaps
 
