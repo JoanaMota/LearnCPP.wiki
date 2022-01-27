@@ -38,7 +38,7 @@
 - [Alternating Character](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/alternating_char.cpp) : nr of necessary deletions to have ABABAB
 - [Valid String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_string.cpp) : a string is valid if all characters of the string appear the same number of times. Only 1 character can be used to achieve this also.
 - :star: [Valid Parentheses](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_parentheses.cpp)
-- :star: [Palindromic Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/palindromic_substring.cpp)
+- :star: [Palindromic Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/palindromic_substrings.cpp)
 
 ## Dictionaries and Hashmaps
 
