@@ -42,9 +42,9 @@
 
 ## Dictionaries and Hashmaps
 
-- [Common Substring](https://github.com/JoanaMota/LearnCPP/Algorithms/DicHashMaps/common_substring.cpp)
-- [Ransom Note](https://github.com/JoanaMota/LearnCPP/Algorithms/DicHashMaps/ransom_note.cpp)
-- [Anagrams within string](https://github.com/JoanaMota/LearnCPP/Algorithms/DicHashMaps/sherlock_anagrams.cpp)
+- [Common Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DicHashMaps/common_substring.cpp)
+- [Ransom Note](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DicHashMaps/ransom_note.cpp)
+- [Anagrams within string](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DicHashMaps/sherlock_anagrams.cpp)
 
 ## Linked Lists
 
