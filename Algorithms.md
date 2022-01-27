@@ -20,7 +20,7 @@
 - [Maximum necessary swaps without being able to swap the same value twice](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/new_year_chaos.cpp)
 - [Increasing Triplet Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : find if exists a triple of indices `(i, j, k)` such that `i < j < k` and `nums[i] < nums[j] < nums[k]`
 - :star: [Container with most water](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/container_most_water.cpp) : calculate the max area of a histogram
-- :star: [Non-overlapping intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/non_overlaping_intervals.cpp)
+- :star: [Non-overlapping intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/non_overlapping_intervals.cpp)
 - :star: [Product of array except on self ](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/product_except_self.cpp) :[1,2,3,4] -> [24,12,8,6] and [-1,1,0,-3,3] -> [0,0,9,0,0] and [1,2,0,0] -> [0,0,0,0]
 
 
