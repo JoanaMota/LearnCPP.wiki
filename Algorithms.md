@@ -39,6 +39,7 @@
 - [Valid String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_string.cpp) : a string is valid if all characters of the string appear the same number of times. Only 1 character can be used to achieve this also.
 - :star: [Valid Parentheses](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_parentheses.cpp)
 - :star: [Palindromic Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/palindromic_substrings.cpp)
+- :star: [Character Replacement](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/character_replacement.cpp) : Count the max substring with the same character after doing k character replacements
 
 ## Dictionaries and Hashmaps
 
@@ -77,6 +78,7 @@
 - :star: [Lowest common ancestor](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/lowest_common_ancestor.cpp)
 - :star: [Serialize and Deserialize BT](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/serialize_deserialize_bt.cpp)
 - :star: [Add and Search word (Trie)](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/add_and_search_tree.cpp)
+- :star: [Max path sum BST](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/max_path_sum.cpp)
 
 
 ## Stacks and Queues
@@ -139,6 +141,7 @@ for (int step = 0; step < (a.size()-1); ++step)
 - [Minimum Time Required](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/minimum_time_required.cpp) : Nr of days required to produce X items from Y nr of machines which take W amount of time to produce 1 item.
 - [Comparator](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/comparator.cpp) : Compare 2 players first sorted descending by score, then ascending by name.
 - [Get missing number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/missing_number.cpp)
+- :star: [Merge Intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_intervals.cpp)
 
 ## [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
 - [Find center of star](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/find_center_of_start.cpp)
@@ -154,10 +157,12 @@ for (int step = 0; step < (a.size()-1); ++step)
 - [Max Subset Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/max_subset_sum.cpp)
 - :star: [Longest Increasing Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/longest_increasing_subsequence.cpp)
 - :star: [Combination Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/combination_sum.cpp)
-- :star: [House Robber](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/house_rober.cpp)
+- :star: [House Robber](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/house_robber.cpp)
+- :star: [House Robber II](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/house_robber_II.cpp)
 
 
 ## Other
 
 - :star: [Nr of islands](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/number_of_islands.cpp)
 - :star: [Compute total area of overlapping rectangles](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/total_area_overlapping_rectangles.cpp)
+- :star: [LRU Cache](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/lru_cache.cpp)
