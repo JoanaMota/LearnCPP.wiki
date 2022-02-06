@@ -7,10 +7,10 @@
 - [Reverse `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#reverse-vector)
 - :star: [Contain Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#contain-duplicates-vector)
 - [Remove Duplicates `vector`](https://github.com/JoanaMota/LearnCPP/wiki/Vector-Algos#remove-duplicates-vector)
-- :star: [Two Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/two_sum.cpp)
+- :star: :b: [Two Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/two_sum.cpp)
 - :star: [Two Sum II with sorted array](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/two_sum_II.cpp)
 - :star: [Three Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/3_sum.cpp)
-- [Move Zeros](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/move_zeros.cpp) : move all zeros to the end of the `vector`.
+- :b: [Move Zeros](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/move_zeros.cpp) : move all zeros to the end of the `vector`.
 - :star: [Maximum sub-array sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/max_subarray.cpp)
 - [Rotate a 2D matrix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/rotate_2d_vector.cpp)
 - [Intersection Vectors](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/intersection_vectors.cpp)
@@ -21,14 +21,15 @@
 - [Increasing Triplet Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/increasing_triplet.cpp) : find if exists a triple of indices `(i, j, k)` such that `i < j < k` and `nums[i] < nums[j] < nums[k]`
 - :star: [Container with most water](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/container_most_water.cpp) : calculate the max area of a histogram
 - :star: [Non-overlapping intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/non_overlapping_intervals.cpp)
-- :star: [Product of array except on self ](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/product_except_self.cpp) :[1,2,3,4] -> [24,12,8,6] and [-1,1,0,-3,3] -> [0,0,9,0,0] and [1,2,0,0] -> [0,0,0,0]
+- :star: [Product of array except on self](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/product_except_self.cpp) :[1,2,3,4] -> [24,12,8,6] and [-1,1,0,-3,3] -> [0,0,9,0,0] and [1,2,0,0] -> [0,0,0,0]
+- :star: [Insert Interval in range of intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/insert_interval.cpp)
 
 
 ## Strings and Chars
 
 - [Reverse String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_string.cpp) : more like a `vector` of chars but ok.
 - [Reverse Integer](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_integer.cpp)
-- [First Unique](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/first_unique.cpp)
+- :b: [First Unique](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/first_unique.cpp)
 - :star: [Valid Palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_palindrome.cpp)
 - :star: [Valid Anagram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_anagram.cpp)
 - :star: [Count and Say](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/count_and_say.cpp) : Count the numbers and say it like "1133444" -> "212334" 2 ones 2 threes and 3 fours
@@ -58,7 +59,8 @@
 - [Merge 2 sorted Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/merge_sorted_lists.cpp)
 - [Check if Singly LL is palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/valid_palindrome.cpp)
 - :star: [Check if Singly LL has a cycle](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/has_cycle.cpp)
-- [:warning: Add the numbers of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/add_two_numbers.cpp): 342 + 465 = 807 which in SLL would be 2->4->3 + 4->6->5 = 7->0->8
+- :star: :b: [Add the numbers of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/add_two_numbers.cpp): 342 + 465 = 807 which in SLL would be 2->4->3 + 4->6->5 = 7->0->8
+- :star: :b: [Add the numbers of 2 Singly LL but now the numbers are not reversed](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/add_two_numbers_II.cpp): 7243 + 564 = 7807 which in SLL would be 7->2->4->3 + 5->6->4 = 7->8->0->7. Use 2 stacks and then create the SLL in reverse OR revert both SLL like in `Add the numbers of 2 Singly LL` and then reverse back;
 - [Intersection of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/intersection.cpp)
 - [:warning: Odd Even Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/odd_even.cpp) : group all the nodes with odd indices together followed by the nodes with even indices. The first node is considered odd, and the second node is even, and so on.
 
@@ -142,6 +144,7 @@ for (int step = 0; step < (a.size()-1); ++step)
 - [Comparator](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/comparator.cpp) : Compare 2 players first sorted descending by score, then ascending by name.
 - [Get missing number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/missing_number.cpp)
 - :star: [Merge Intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_intervals.cpp)
+- :star: [Longest consecutive sequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/longest_consecutive_sequence.cpp)
 
 ## [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
 - [Find center of star](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/find_center_of_start.cpp)
@@ -150,9 +153,9 @@ for (int step = 0; step < (a.size()-1); ++step)
 
 ## [Dynamic Programming](https://github.com/JoanaMota/LearnCPP/wiki/Dynamic-Programming)
 - :star: [Fibonacci](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/fibonacci.cpp)
-- :star: [Best time to buy and sell](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/best_time_buy_sell.cpp)
+- :star: :b: [Best time to buy and sell](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/best_time_buy_sell.cpp)
 - :star: [Climb Stairs](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/climb_stairs.cpp)
-- [Unique Paths](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/unique_paths.cpp) : All possible ways to reach the right bottom corner of a matrix
+- :star: [Unique Paths](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/unique_paths.cpp) : All possible ways to reach the right bottom corner of a matrix
 - :star: [Coin Change](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/coin_change.cpp) : Minimum number of coins to reach a desired amount of money
 - [Max Subset Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/max_subset_sum.cpp)
 - :star: [Longest Increasing Subsequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DynamicProgramming/longest_increasing_subsequence.cpp)
@@ -164,5 +167,20 @@ for (int step = 0; step < (a.size()-1); ++step)
 ## Other
 
 - :star: [Nr of islands](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/number_of_islands.cpp)
-- :star: [Compute total area of overlapping rectangles](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/total_area_overlapping_rectangles.cpp)
 - :star: [LRU Cache](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/lru_cache.cpp)
+- [Majority Number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/majority_number.cpp)
+### Geometry
+- [Rectangle Overlap](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/rectangle_overlap.cpp)
+- :star: [Compute total area of overlapping rectangles](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/total_area_overlapping_rectangles.cpp)
+- [Mirror reflection](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/mirror_reflection.cpp)
+- [Nr of points inside circle](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/nr_points_inside_circle.cpp)
+
+## Math
+- :star: [Count primes](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Math/count_primes.cpp)
+- [Fizz Buzz](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Math/fizz_buzz.cpp)
+- [Pow](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Math/pow.cpp)
+- [Roman to integer](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Math/roman_to_int.cpp)
+
+## Design
+- :b: [Min Stack](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Design/min_stack.cpp) : Stack that supports push, pop, top, and retrieving the minimum element in constant time.
+- [Shuffle Array](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Design/shuffle_array.cpp)
