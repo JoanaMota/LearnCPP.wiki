@@ -3,6 +3,7 @@
 [Home][home]
 
 - The Standard Template Library (STL) Containers
+  - [Array][array]
   - [Vectors][vectors]
     - Vectors and Memory
     - 2D Vectors
@@ -85,6 +86,7 @@
   - Linked Lists
 
 [home]: https://github.com/JoanaMota/LearnCPP/wiki
+[array]: https://github.com/JoanaMota/LearnCPP/wiki/Arrays
 [vectors]: https://github.com/JoanaMota/LearnCPP/wiki/Vectors
 [lists]: https://github.com/JoanaMota/LearnCPP/wiki/Lists
 [setsmaps]: https://github.com/JoanaMota/LearnCPP/wiki/Sets-Maps

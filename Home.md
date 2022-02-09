@@ -2,6 +2,7 @@
 
 - The Standard Template Library (STL) Containers
 
+  - [Array](https://github.com/JoanaMota/LearnCPP/wiki/Arrays)
   - [Vectors](https://github.com/JoanaMota/LearnCPP/wiki/Vectors)
     - Vectors and Memory
     - 2D Vectors
