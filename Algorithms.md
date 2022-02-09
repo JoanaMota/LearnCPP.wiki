@@ -23,6 +23,8 @@
 - :star: [Non-overlapping intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/non_overlapping_intervals.cpp)
 - :star: [Product of array except on self](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/product_except_self.cpp) :[1,2,3,4] -> [24,12,8,6] and [-1,1,0,-3,3] -> [0,0,9,0,0] and [1,2,0,0] -> [0,0,0,0]
 - :star: [Insert Interval in range of intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/insert_interval.cpp)
+- [Minimum swaps in array with consecutive numbers](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/minimum_swaps.cpp)
+- [Array manipulation](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/array_manipulation.cpp)
 
 
 ## Strings and Chars
@@ -47,6 +49,8 @@
 - [Common Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DicHashMaps/common_substring.cpp)
 - [Ransom Note](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DicHashMaps/ransom_note.cpp)
 - [Anagrams within string](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DicHashMaps/sherlock_anagrams.cpp)
+- [Count triplets](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DicHashMaps/count_triplets.cpp) : Geometry progression
+- :star: [Frequency queries](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/DicHashMaps/frequency_queries.cpp): Construct 2 maps, one with the data and another with the frequencies to check an existent frequency in constant time.
 
 ## Linked Lists
 
@@ -145,6 +149,7 @@ for (int step = 0; step < (a.size()-1); ++step)
 - [Get missing number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/missing_number.cpp)
 - :star: [Merge Intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_intervals.cpp)
 - :star: [Longest consecutive sequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/longest_consecutive_sequence.cpp)
+- :star: [Fraudulent activity notifications](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/fraudulent_activity.cpp) : Use [Counting Sort](https://www.programiz.com/dsa/counting-sort) to access the sorted data
 
 ## [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
 - [Find center of star](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/find_center_of_start.cpp)
