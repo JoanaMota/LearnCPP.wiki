@@ -43,6 +43,7 @@
 - :star: [Valid Parentheses](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_parentheses.cpp)
 - :star: [Palindromic Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/palindromic_substrings.cpp)
 - :star: [Character Replacement](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/character_replacement.cpp) : Count the max substring with the same character after doing k character replacements
+- [Special Palindrome string](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/special_string.cpp)
 
 ## Dictionaries and Hashmaps
 
@@ -135,6 +136,7 @@ for (int step = 0; step < (a.size()-1); ++step)
   2. The left and right subarrays are also divided using the same approach, until each subarray contains a single element.
   3. Finally, elements are combined to form a sorted array. 
 - [Merge Sort 2 Vectors](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sorted_vectors.cpp)
+- :star: [Merge Sort with count the nr of swaps](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_sort_count_inversions.cpp)
 - :star: [Find Min in Rotated Sorted Array](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_min.cpp) : find the minimum value (Linear and Binary search)
 - [Find Peak](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/find_peak.cpp)
 - [Sort colors in-place](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/sort_colors.cpp)

@@ -27,3 +27,19 @@ The storage is growing geometrically to ensure the requirement of the amortized 
 [2D Vector In C++ With User Defined Size](https://www.geeksforgeeks.org/2d-vector-in-cpp-with-user-defined-size/)
 
 Like Matrixes.
+
+## 2D Vector vs 2D Arrays
+
+Since the 2D vector does not layout contiguously in memory like the 2D array accessing a 2D array can be faster.
+
+[Checkout this code example which compares 2D `std::vector` with a 2D array and a 2D `std::array`]()
+
+Time difference for this example:
+```
+Vector    access: 23551 Time: 300 nanoseconds
+Array     access: 23551 Time: 206 nanoseconds
+STL Array access: 23551 Time: 258 nanoseconds
+```
+
+:warning: We get a better performance with the simple 2D array.
+
