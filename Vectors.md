@@ -32,7 +32,7 @@ Like Matrixes.
 
 Since the 2D vector does not layout contiguously in memory like the 2D array accessing a 2D array can be faster.
 
-[Checkout this code example which compares 2D `std::vector` with a 2D array and a 2D `std::array`]()
+[Checkout this code example which compares 2D `std::vector` with a 2D array and a 2D `std::array`](https://github.com/JoanaMota/LearnCPP/blob/main/TheStandardTemplateLibrarySTL/2d_vector_vs_array.cpp)
 
 Time difference for this example:
 ```
