@@ -178,6 +178,8 @@ for (int step = 0; step < (a.size()-1); ++step)
 - :star: [Nr of islands](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/number_of_islands.cpp)
 - :star: [LRU Cache](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/lru_cache.cpp)
 - [Majority Number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/majority_number.cpp)
+- :star: [K closest points to the origin](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/k_closest_point_to_origin.cpp) : multimap with distances and std::pair
+
 ### Geometry
 - [Rectangle Overlap](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/rectangle_overlap.cpp)
 - :star: [Compute total area of overlapping rectangles](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/total_area_overlapping_rectangles.cpp)
