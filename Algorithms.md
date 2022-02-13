@@ -25,6 +25,7 @@
 - :star: [Insert Interval in range of intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/insert_interval.cpp)
 - [Minimum swaps in array with consecutive numbers](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/minimum_swaps.cpp)
 - [Array manipulation](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/array_manipulation.cpp)
+- [Min absolute difference](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/min_abs_dif.cpp)
 
 
 ## Strings and Chars
@@ -152,6 +153,7 @@ for (int step = 0; step < (a.size()-1); ++step)
 - :star: [Merge Intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_intervals.cpp)
 - :star: [Longest consecutive sequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/longest_consecutive_sequence.cpp)
 - :star: [Fraudulent activity notifications](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/fraudulent_activity.cpp) : Use [Counting Sort](https://www.programiz.com/dsa/counting-sort) to access the sorted data
+- :star: [Shortest Path in Binary Matrix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/shortest_path_binary_matrix.cpp) : Use BFS to search the entire matrix and increase length after testing all 8 directions of a coordinate.
 
 ## [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
 - [Find center of star](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/find_center_of_start.cpp)

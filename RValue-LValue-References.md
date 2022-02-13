@@ -10,7 +10,7 @@ int value = 7;
 
 `7` : **RValue** because it's on the Right.
 
-In C++ **LValue** is basically anything that you can take the address of. **RValues** on the other hand you cannot take the address.
+In C++ **LValue** is basically anything that you can take the address of. **RValues** on the other hand you cannot take the address since they denote temporary objects which are destroyed at the next semicolon.
 
 For example:
 
@@ -69,3 +69,19 @@ check(CTest());     // RValue function!
 ```
 
 **RValue** References are used for Move Semantics. Move semantics allows you to avoid unnecessary copies when working with temporary objects that are about to evaporate, and whose resources can safely be taken from that temporary object and used by another.
+
+
+## Moving from **LValue**
+
+Sometimes we want the compiler to treat an **LValue** as if it were an **RValue**, so it can invoke the move constructor, even though it could be potentially unsafe.
+
+For this we can use `std::move(some_lvalue)` which casts an **LValue** to an **RValue**, thus enabling a subsequent move.
+
+Example:
+```cpp
+unique_ptr<Shape> a(new Triangle);
+unique_ptr<Shape> b(a);              // still an error
+unique_ptr<Shape> c(std::move(a));   // okay
+```
+
+This way we made our intentions clear: "Dear constructor, do whatever you want with a in order to initialize c; I don't care about a anymore. Feel free to have your way with a."
