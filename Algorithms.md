@@ -11,7 +11,7 @@
 - :star: [Two Sum II with sorted array](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/two_sum_II.cpp)
 - :star: [Three Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/3_sum.cpp)
 - :b: [Move Zeros](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/move_zeros.cpp) : move all zeros to the end of the `vector`.
-- :star: [Maximum sub-array sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/max_subarray.cpp)
+- :star: :b: [Maximum sub-array sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/max_subarray.cpp)
 - [Rotate a 2D matrix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/rotate_2d_vector.cpp)
 - [Intersection Vectors](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/intersection_vectors.cpp)
 - [Find the only single number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/ArraysVectors/single_number.cpp)
@@ -31,7 +31,7 @@
 ## Strings and Chars
 
 - [Reverse String](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_string.cpp) : more like a `vector` of chars but ok.
-- [Reverse Integer](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_integer.cpp)
+- :b: [Reverse Integer](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_integer.cpp)
 - :b: [First Unique](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/first_unique.cpp)
 - :star: [Valid Palindrome](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_palindrome.cpp)
 - :star: [Valid Anagram](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/valid_anagram.cpp)
@@ -45,6 +45,7 @@
 - :star: [Palindromic Substring](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/palindromic_substrings.cpp)
 - :star: [Character Replacement](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/character_replacement.cpp) : Count the max substring with the same character after doing k character replacements
 - [Special Palindrome string](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/special_string.cpp)
+- :b: [Reverse words in a sentence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/StringsChars/reverse_sentence.cpp)
 
 ## Dictionaries and Hashmaps
 
@@ -67,14 +68,14 @@
 - :star: [Check if Singly LL has a cycle](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/has_cycle.cpp)
 - :star: :b: [Add the numbers of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/add_two_numbers.cpp): 342 + 465 = 807 which in SLL would be 2->4->3 + 4->6->5 = 7->0->8
 - :star: :b: [Add the numbers of 2 Singly LL but now the numbers are not reversed](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/add_two_numbers_II.cpp): 7243 + 564 = 7807 which in SLL would be 7->2->4->3 + 5->6->4 = 7->8->0->7. Use 2 stacks and then create the SLL in reverse OR revert both SLL like in `Add the numbers of 2 Singly LL` and then reverse back;
-- [Intersection of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/intersection.cpp)
+- :b: [Intersection of 2 Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/intersection.cpp)
 - [:warning: Odd Even Singly LL](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/LinkedLists/odd_even.cpp) : group all the nodes with odd indices together followed by the nodes with even indices. The first node is considered odd, and the second node is even, and so on.
 
 
 ## Tree
 
 - [Height](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/height.cpp)
-- :star: [Is Valid](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_valid.cpp)
+- :star: :b: [Is Valid](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_valid.cpp)
 - [Is Same](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_same.cpp)
 - [Is Symmetric](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_symmetric.cpp)
 - :star: [Is Subtree](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/is_subtree.cpp)
@@ -85,7 +86,7 @@
 - [Level order traversal ZigZag](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/level_order_traversal_zigzag.cpp)
 - :star: [Lowest common ancestor](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/lowest_common_ancestor.cpp)
 - :star: [Serialize and Deserialize BT](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/serialize_deserialize_bt.cpp)
-- :star: [Add and Search word (Trie)](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/add_and_search_tree.cpp)
+- :star: :b: [Add and Search word (Trie)](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/add_and_search_tree.cpp)
 - :star: [Max path sum BST](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Trees/max_path_sum.cpp)
 
 
@@ -149,11 +150,12 @@ for (int step = 0; step < (a.size()-1); ++step)
 - [Triple Sum](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/triple_sum.cpp)
 - [Minimum Time Required](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/minimum_time_required.cpp) : Nr of days required to produce X items from Y nr of machines which take W amount of time to produce 1 item.
 - [Comparator](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/comparator.cpp) : Compare 2 players first sorted descending by score, then ascending by name.
-- [Get missing number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/missing_number.cpp)
+- :b: [Get missing number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/missing_number.cpp)
 - :star: [Merge Intervals](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/merge_intervals.cpp)
 - :star: [Longest consecutive sequence](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/longest_consecutive_sequence.cpp)
 - :star: [Fraudulent activity notifications](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/fraudulent_activity.cpp) : Use [Counting Sort](https://www.programiz.com/dsa/counting-sort) to access the sorted data
 - :star: [Shortest Path in Binary Matrix](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/shortest_path_binary_matrix.cpp) : Use BFS to search the entire matrix and increase length after testing all 8 directions of a coordinate.
+- :b: [Lexicographical numbers](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/SortSearch/lexicographical_numbers.cpp) : `1 10 11 12 13 14 15 16 17 18 19 2 20 21 22 23 24 25 26 27 3 4 5 6 7 8 9`
 
 ## [Graphs](https://github.com/JoanaMota/LearnCPP/wiki/Graphs)
 - [Find center of star](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Graphs/find_center_of_start.cpp)
@@ -179,6 +181,7 @@ for (int step = 0; step < (a.size()-1); ++step)
 - :star: [LRU Cache](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/lru_cache.cpp)
 - [Majority Number](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/majority_number.cpp)
 - :star: [K closest points to the origin](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/k_closest_point_to_origin.cpp) : multimap with distances and std::pair
+- [Is robot in circular motion](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/is_robot_in_circular_mov.cpp)
 
 ### Geometry
 - [Rectangle Overlap](https://github.com/JoanaMota/LearnCPP/blob/main/Algorithms/Others/rectangle_overlap.cpp)
