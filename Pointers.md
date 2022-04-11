@@ -44,9 +44,13 @@ Right before return
 
 :thinking: So what if we don't want to take care about correctly deleting every pointer when they get out of scope?
 
-:sunglasses: So that's when [**Smart Pointers**](https://www.geeksforgeeks.org/smart-pointers-cpp/) come to the rescue
+:sunglasses: So that's when **Smart Pointers** come to the rescue.
 
-# Unique Pointers
+# [Smart Pointers](https://www.internalpointers.com/post/beginner-s-look-smart-pointers-modern-c)
+
+For more information on how to use them checkout [this](https://www.geeksforgeeks.org/smart-pointers-cpp/).
+
+## Unique Pointers
 
 `#include <memory>`
 
@@ -88,7 +92,7 @@ Destructing 55
 Destructing 1
 ```
 
-# Shared Pointers
+## Shared Pointers
 
 `#include <memory>`
 
