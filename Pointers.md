@@ -42,6 +42,29 @@ Destructing 0
 Right before return
 ```
 
+## Pointers and Memory leaks
+
+```cpp
+// pointer is destroyed because it goes out of scope,
+// but not the object it pointed to. memory leak
+if (1) {
+ Foo *myfoo = new Foo("foo");
+}
+
+
+// pointer is destroyed because it goes out of scope,
+// object it points to is deleted. no memory leak
+if(1) {
+ Foo *myfoo = new Foo("foo");
+ delete myfoo;
+}
+
+// no memory leak, object goes out of scope
+if(1) {
+ Foo myfoo("foo");
+}
+```
+
 :thinking: So what if we don't want to take care about correctly deleting every pointer when they get out of scope?
 
 :sunglasses: So that's when **Smart Pointers** come to the rescue.

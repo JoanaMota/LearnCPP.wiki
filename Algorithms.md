@@ -1,5 +1,8 @@
 # [Algorithms](https://the-algorithms.com/)
 
+Learning materials:
+- [Algorithms Book, 4th Edition](https://algs4.cs.princeton.edu/home/)
+
 [Recursion](https://github.com/JoanaMota/LearnCPP/wiki/Recursion)
 
 ## Arrays and Vectors
